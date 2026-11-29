@@ -706,47 +706,42 @@
     <desc lang="en">Angshuman launches a break-up consultancy with his friend Gupi after completing his MBA. He falls for Labonyo, who believes in old-school romance and must find a way to conceal his job.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30160492_b_h10_ac.jpg"/>
   </programme>
-  <programme start="20261129023000 +0000" stop="20261129030000 +0000" channel="zeebangla">
-    <title lang="en">Sakaler Sure</title>
-    <desc lang="en">S1 , E225 : Talented singers and artists perform some of the most popular devotional and folk songs of Bengali music and enthral the audience with their performance.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29905543_b_h10_aa.jpg"/>
+  <programme start="20261129023000 +0000" stop="20261129032600 +0000" channel="zeebangla">
+    <title lang="en">Sokaler Sure</title>
+    <desc lang="en">S1 , E20 : Talented singers and artists perform some of the most popular devotional and folk songs of Bengali music and enthral the audience with their performance.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29794356_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20261129030000 +0000" stop="20261129033000 +0000" channel="zeebangla">
-    <title lang="en">Sakaler Sure</title>
-    <desc lang="en">S1 , E225 : Talented singers and artists perform some of the most popular devotional and folk songs of Bengali music and enthral the audience with their performance.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29905543_b_h10_aa.jpg"/>
+  <programme start="20261129032600 +0000" stop="20261129060000 +0000" channel="zeebangla">
+    <title lang="en">Swarthapor</title>
+    <desc lang="en">Swarthapor</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29368720_b_h10_ab.jpg"/>
   </programme>
-  <programme start="20261129033000 +0000" stop="20261129060000 +0000" channel="zeebangla">
-    <title lang="en">Swarthopar</title>
-    <desc lang="en">Swarthopar</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30252102_b_h10_ab.jpg"/>
-  </programme>
-  <programme start="20261129060000 +0000" stop="20261129090000 +0000" channel="zeebangla">
+  <programme start="20261129060000 +0000" stop="20261129090500 +0000" channel="zeebangla">
     <title lang="en">Annaye Atyachar</title>
     <desc lang="en">An inebriated Udayan spends a night with his friend's daughter, Kunti, mistaking her to be his wife. He leaves unaware the next morning, setting off a chain of chaotic events.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12632801_b_h10_ag.jpg"/>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261129120000 +0000" channel="zeebangla">
+  <programme start="20261129090500 +0000" stop="20261129115300 +0000" channel="zeebangla">
     <title lang="en">Swapno</title>
     <desc lang="en">A woman leaves a kind-hearted man owing to a misunderstanding and marries his younger brother. However, it turns out that he is the complete opposite of his elder brother.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30396445_b_h8_ac.jpg"/>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261129143000 +0000" channel="zeebangla">
+  <programme start="20261129115300 +0000" stop="20261129144100 +0000" channel="zeebangla">
     <title lang="en">Matir Manush</title>
     <desc lang="en">After Meeting With An Accident, Payel Falls In Love With A Man. Things Turn When Her Father Disapproves Of Their Relationship.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29785833_v_h10_ab.jpg"/>
   </programme>
-  <programme start="20261129143000 +0000" stop="20261129173000 +0000" channel="zeebangla">
+  <programme start="20261129144100 +0000" stop="20261129174800 +0000" channel="zeebangla">
     <title lang="en">Deewana</title>
     <desc lang="en">A newlywed Kajal gets widowed when her husband, Ravi, is killed by his enemies. She moves to another city and gets married to Raja, but her life takes a turn when Ravi returns from the dead.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p76401_v_h10_ab.jpg"/>
   </programme>
-  <programme start="20261129173000 +0000" stop="20261129200000 +0000" channel="zeebangla">
-    <title lang="en">Mouchak</title>
+  <programme start="20261129174800 +0000" stop="20261129200500 +0000" channel="zeebangla">
+    <title lang="en">Mauchaak</title>
     <desc lang="en">Things take a dramatic turn when Sitesh, who is in love with his neighbour Neepa, finds himself in the middle of a flurry of marriage proposals from older single women.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18802126_b_h10_aa.jpg"/>
+    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/f3kpHdtF.jpg"/>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261129220000 +0000" channel="zeebangla">
+  <programme start="20261129200500 +0000" stop="20261129220000 +0000" channel="zeebangla">
     <title lang="en">Dev I Love You</title>
     <desc lang="en">Chanpa, a teenager, is a die-hard fan of Dev, a superstar in Bengali cinema. One day, she decides to leave her strict and controlling parents and travel to Kolkata to meet Dev.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30483822_b_h8_aa.jpg"/>
@@ -756,9 +751,9 @@
     <desc lang="en">Mitali is desperate to get Gogol, her son, admitted to a reputed school and tries her best to prepare her son for the admission test. However, he fails to pass every time.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/f3kpHdtF.jpg"/>
   </programme>
-  <programme start="20261129233000 +0000" stop="20261130003000 +0000" channel="zeebangla">
+  <programme start="20261129233000 +0000" stop="20261130002600 +0000" channel="zeebangla">
     <title lang="en">Patanjali Yog - By Yogrishi Swami Ramdev</title>
-    <desc lang="en">S1 , E591 : Baba Ramdev emphasises the importance of yoga and demonstrates various asanas and breathing exercises that enable one to lead a healthy and stress-free life.</desc>
+    <desc lang="en">S1 , E1519 : Baba Ramdev emphasises the importance of yoga and demonstrates various asanas and breathing exercises that enable one to lead a healthy and stress-free life.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p28747290_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261129000000 +0000" stop="20261129003000 +0000" channel="indiatoday">
@@ -1198,7 +1193,7 @@
   </programme>
   <programme start="20261129013000 +0000" stop="20261129020000 +0000" channel="starplushd">
     <title lang="en">Anupamaa</title>
-    <desc lang="en">S1 , E2216 : Anupamaa sacrifices her personal ambitions to dedicate her life to her family. However, she eventually decides to live on her own terms after failing to receive credit for her many trials.</desc>
+    <desc lang="en">S1 , E2216 : Gautam sends Ansh a legal notice seeking Pranshi's custody, leaving Ansh in tears. Meanwhile, Anupama worries about Gautam's evidence.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18094069_b_h8_ae.jpg"/>
   </programme>
   <programme start="20261129020000 +0000" stop="20261129023000 +0000" channel="starplushd">
@@ -1233,7 +1228,7 @@
   </programme>
   <programme start="20261129050000 +0000" stop="20261129053000 +0000" channel="starplushd">
     <title lang="en">Anupamaa</title>
-    <desc lang="en">S1 , E2216 : Anupamaa sacrifices her personal ambitions to dedicate her life to her family. However, she eventually decides to live on her own terms after failing to receive credit for her many trials.</desc>
+    <desc lang="en">S1 , E2216 : Gautam sends Ansh a legal notice seeking Pranshi's custody, leaving Ansh in tears. Meanwhile, Anupama worries about Gautam's evidence.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18094069_b_h8_ae.jpg"/>
   </programme>
   <programme start="20261129053000 +0000" stop="20261129060000 +0000" channel="starplushd">
@@ -1263,7 +1258,7 @@
   </programme>
   <programme start="20261129083000 +0000" stop="20261129090000 +0000" channel="starplushd">
     <title lang="en">Anupamaa</title>
-    <desc lang="en">S1 , E2216 : Anupamaa sacrifices her personal ambitions to dedicate her life to her family. However, she eventually decides to live on her own terms after failing to receive credit for her many trials.</desc>
+    <desc lang="en">S1 , E2216 : Gautam sends Ansh a legal notice seeking Pranshi's custody, leaving Ansh in tears. Meanwhile, Anupama worries about Gautam's evidence.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18094069_b_h8_ae.jpg"/>
   </programme>
   <programme start="20261129090000 +0000" stop="20261129120000 +0000" channel="starplushd">
@@ -1278,7 +1273,7 @@
   </programme>
   <programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="starplushd">
     <title lang="en">Anupamaa</title>
-    <desc lang="en">S1 , E2216 : Anupamaa sacrifices her personal ambitions to dedicate her life to her family. However, she eventually decides to live on her own terms after failing to receive credit for her many trials.</desc>
+    <desc lang="en">S1 , E2216 : Gautam sends Ansh a legal notice seeking Pranshi's custody, leaving Ansh in tears. Meanwhile, Anupama worries about Gautam's evidence.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18094069_b_h8_ae.jpg"/>
   </programme>
   <programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="starplushd">
@@ -1328,7 +1323,7 @@
   </programme>
   <programme start="20261129183000 +0000" stop="20261129190000 +0000" channel="starplushd">
     <title lang="en">Kyunki Rishton Ke Bhi Roop Badalte Hain</title>
-    <desc lang="en">S1 , E254 : After leaving Akshay and Madhavi at the boarding school, an emotional Vrinda takes over as the new boss of the Jamshedpur plant.</desc>
+    <desc lang="en">S1 , E254 : Vrinda supports Angad against Sheetal's claims, standing by him. Meanwhile, Timsi and Gopu pretend the event was successful to keep the truth hidden from everyone.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32915623_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261129190000 +0000" stop="20261129193000 +0000" channel="starplushd">
@@ -3466,24 +3461,24 @@
     <desc lang="en">S1 , E5818 : Every morning, viewers can start their day with a spiritual show. Shri Harikeshanallur tells the future. Bhavani Senthil gives advice for healthy living.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p11071709_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261129020000 +0000" stop="20261129023000 +0000" channel="zeetamil">
+  <programme start="20261129020000 +0000" stop="20261129023300 +0000" channel="zeetamil">
     <title lang="en">Olimayamana Ethirkaalam</title>
     <desc lang="en">S1 , E5818 : Every morning, viewers can start their day with a spiritual show. Shri Harikeshanallur tells the future. Bhavani Senthil gives advice for healthy living.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p11071709_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261129023000 +0000" stop="20261129030000 +0000" channel="zeetamil">
+  <programme start="20261129023300 +0000" stop="20261129030000 +0000" channel="zeetamil">
     <title lang="en">Sa Re Ga Ma Pa</title>
-    <desc lang="en">S3 , E15 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
+    <desc lang="en">S1 , E15 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18296258_b_h8_aj.jpg"/>
   </programme>
   <programme start="20261129030000 +0000" stop="20261129033000 +0000" channel="zeetamil">
     <title lang="en">Sa Re Ga Ma Pa</title>
-    <desc lang="en">S3 , E15 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
+    <desc lang="en">S1 , E15 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18296258_b_h8_aj.jpg"/>
   </programme>
   <programme start="20261129033000 +0000" stop="20261129040000 +0000" channel="zeetamil">
     <title lang="en">Sa Re Ga Ma Pa</title>
-    <desc lang="en">S3 , E15 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
+    <desc lang="en">S1 , E15 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18296258_b_h8_aj.jpg"/>
   </programme>
   <programme start="20261129040000 +0000" stop="20261129070000 +0000" channel="zeetamil">
@@ -3511,24 +3506,24 @@
     <desc lang="en">On their journey to Rameswaram, a family from North India encounters a series of mishaps until a stranger decides to help them out.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p25502789_v_h10_ab.jpg"/>
   </programme>
-  <programme start="20261129110000 +0000" stop="20261129133000 +0000" channel="zeetamil">
+  <programme start="20261129110000 +0000" stop="20261129132900 +0000" channel="zeetamil">
     <title lang="en">Sethupathi</title>
     <desc lang="en">Sethupathi, a tough police officer, investigates the murder of an inspector. His findings lead to the arrest of Vathiyar, an influential man in Madurai, but put his life, career and family at risk.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12594955_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="zeetamil">
+  <programme start="20261129132900 +0000" stop="20261129140000 +0000" channel="zeetamil">
     <title lang="en">Sa Re Ga Ma Pa</title>
-    <desc lang="en">S3 , E17 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
+    <desc lang="en">S1 , E17 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18296258_b_h8_aj.jpg"/>
   </programme>
   <programme start="20261129140000 +0000" stop="20261129143000 +0000" channel="zeetamil">
     <title lang="en">Sa Re Ga Ma Pa</title>
-    <desc lang="en">S3 , E17 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
+    <desc lang="en">S1 , E17 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18296258_b_h8_aj.jpg"/>
   </programme>
   <programme start="20261129143000 +0000" stop="20261129150000 +0000" channel="zeetamil">
     <title lang="en">Sa Re Ga Ma Pa</title>
-    <desc lang="en">S3 , E17 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
+    <desc lang="en">S1 , E17 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18296258_b_h8_aj.jpg"/>
   </programme>
   <programme start="20261129150000 +0000" stop="20261129153000 +0000" channel="zeetamil">
@@ -3641,185 +3636,140 @@
     <desc lang="en">S1 , E2366 : An astrologer predicts futures based on zodiac signs and planetary motions, and narrates tales from ancient Hindu scriptures.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29121663_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261129023000 +0000" stop="20261129030000 +0000" channel="zeemarathi">
-    <title lang="en">Taarini</title>
-    <desc lang="en">S1 , E448 : Rekha quietly overhears as Sumi engages in a conversation with Taarini regarding the upcoming mission.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905426_b_h10_ac.jpg"/>
+  <programme start="20261129023000 +0000" stop="20261129033000 +0000" channel="zeemarathi">
+    <title lang="en">Home Minister</title>
+    <desc lang="en">The host visits homemakers from across Maharashtra and challenges them to a series of fun games and gives them a chance to complete all the tasks and win the grand prize.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p14746848_b_h10_ab.jpg"/>
   </programme>
-  <programme start="20261129030000 +0000" stop="20261129033000 +0000" channel="zeemarathi">
-    <title lang="en">Kamali</title>
-    <desc lang="en">S1 , E501 : A courageous kabaddi champion hailing from the countryside of Maharashtra challenges her family's expectations by venturing to Mumbai in pursuit of her aspirations.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30594191_b_h8_ad.jpg"/>
+  <programme start="20261129033000 +0000" stop="20261129040100 +0000" channel="zeemarathi">
+    <title lang="en">RJR Hospital</title>
+    <desc lang="en">S1 , E501 : Doctors of a wellness center suggest remedies for various chronic diseases and provide a few tips and suggestions on staying safe.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p25355634_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20261129033000 +0000" stop="20261129040000 +0000" channel="zeemarathi">
+  <programme start="20261129040100 +0000" stop="20261129042900 +0000" channel="zeemarathi">
     <title lang="en">Home Minister</title>
     <desc lang="en">S1 , E80 : The host visits homemakers from across Maharashtra and challenges them to a series of fun games and gives them a chance to complete all the tasks and win the grand prize.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32089469_b_h8_aa.jpg"/>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261129043000 +0000" channel="zeemarathi">
-    <title lang="en">Sanai Chaughade</title>
-    <desc lang="en">S1 , E248 : Haunted by his past, Jay resists love. But when Sharvari enters his world, fate sparks a clash of ideals, families and fears, pushing two opposites to discover whether love can heal old wounds.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32659244_b_h10_ad.jpg"/>
-  </programme>
-  <programme start="20261129043000 +0000" stop="20261129050000 +0000" channel="zeemarathi">
-    <title lang="en">Deep Jyoti</title>
-    <desc lang="en">S1 , E222 : The lives of three sisters take a dramatic turn when they marry into a prestigious, wealthy family. Jyoti must navigate family tensions to solve the mystery of her brother's death.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32865339_b_h8_ac.jpg"/>
-  </programme>
-  <programme start="20261129050000 +0000" stop="20261129053000 +0000" channel="zeemarathi">
-    <title lang="en">Taarini</title>
-    <desc lang="en">S1 , E448 : Rekha quietly overhears as Sumi engages in a conversation with Taarini regarding the upcoming mission.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905426_b_h10_ac.jpg"/>
-  </programme>
-  <programme start="20261129053000 +0000" stop="20261129060000 +0000" channel="zeemarathi">
+  <programme start="20261129042900 +0000" stop="20261129062900 +0000" channel="zeemarathi">
     <title lang="en">Dhaktya Sunbai</title>
     <desc lang="en">S1 , E61 : An orphan girl's beliefs make her fall in love, feel belonged and eventually become a daughter-in-law.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
-  <programme start="20261129060000 +0000" stop="20261129063000 +0000" channel="zeemarathi">
-    <title lang="en">Veen Doghantali Hi Tutena</title>
-    <desc lang="en">S1 , E467 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
-  </programme>
-  <programme start="20261129063000 +0000" stop="20261129073000 +0000" channel="zeemarathi">
+  <programme start="20261129062900 +0000" stop="20261129073000 +0000" channel="zeemarathi">
     <title lang="en">Aamhi Saare Khavayye</title>
     <desc lang="en">S1 , E104 : Celebrities and everyday cooks share recipes and kitchen tips. It's a warm, fun show where food brings people together in surprising ways.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p8788002_b_h10_ab.jpg"/>
   </programme>
-  <programme start="20261129073000 +0000" stop="20261129080000 +0000" channel="zeemarathi">
-    <title lang="en">Savlayachi Janu Savali</title>
-    <desc lang="en">S1 , E759 : An irate Savali enters Sarang's residence to challenge him over grievances. However, Tilottama appears and creates friction.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29097156_b_h10_ae.jpg"/>
+  <programme start="20261129073000 +0000" stop="20261129102800 +0000" channel="zeemarathi">
+    <title lang="en">Deool Band</title>
+    <desc lang="en">After returning to India, Dr Raghav is shocked to see that the entire country blindly worships God. He decides to challenge the existence of God and asks to shut the temple in the locality.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12337155_v_h10_ab.jpg"/>
   </programme>
-  <programme start="20261129080000 +0000" stop="20261129090000 +0000" channel="zeemarathi">
-    <title lang="en">Lakshmi Nivas</title>
-    <desc lang="en">S1 , E658 : Lakshmi is devastated after Ishita's treachery comes to light. Soon, the Dalvis grow frantic when she does not come back home.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29094815_b_h10_ab.jpg"/>
+  <programme start="20261129102800 +0000" stop="20261129120000 +0000" channel="zeemarathi">
+    <title lang="en">Sa Re Ga Ma Pa 2026</title>
+    <desc lang="en">S1 , E658 : Aspiring singers from across India compete on Sa Re Ga Ma Pa 2026. With powerful performances and fierce competition, they chase their dream of becoming music stars.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33877715_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261129093000 +0000" channel="zeemarathi">
+  <programme start="20261129120000 +0000" stop="20261129125900 +0000" channel="zeemarathi">
     <title lang="en">Sanai Chaughade</title>
     <desc lang="en">S1 , E248 : Haunted by his past, Jay resists love. But when Sharvari enters his world, fate sparks a clash of ideals, families and fears, pushing two opposites to discover whether love can heal old wounds.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32659244_b_h10_ad.jpg"/>
   </programme>
-  <programme start="20261129093000 +0000" stop="20261129100000 +0000" channel="zeemarathi">
+  <programme start="20261129125900 +0000" stop="20261129132900 +0000" channel="zeemarathi">
     <title lang="en">Dhaktya Sunbai</title>
     <desc lang="en">S1 , E61 : An orphan girl's beliefs make her fall in love, feel belonged and eventually become a daughter-in-law.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
-  <programme start="20261129100000 +0000" stop="20261129103000 +0000" channel="zeemarathi">
-    <title lang="en">Kamali</title>
-    <desc lang="en">S1 , E501 : A courageous kabaddi champion hailing from the countryside of Maharashtra challenges her family's expectations by venturing to Mumbai in pursuit of her aspirations.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30594191_b_h8_ad.jpg"/>
-  </programme>
-  <programme start="20261129103000 +0000" stop="20261129120000 +0000" channel="zeemarathi">
-    <title lang="en">Sa Re Ga Ma Pa 2026</title>
-    <desc lang="en">S1 , E27 : Talented vocalists perform on a prominent platform to earn the prestigious title of top musician. Furthermore, these performers seek recognition.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33877715_b_h8_ab.jpg"/>
-  </programme>
-  <programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="zeemarathi">
-    <title lang="en">Deep Jyoti</title>
-    <desc lang="en">S1 , E222 : The lives of three sisters take a dramatic turn when they marry into a prestigious, wealthy family. Jyoti must navigate family tensions to solve the mystery of her brother's death.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32865339_b_h8_ac.jpg"/>
-  </programme>
-  <programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="zeemarathi">
-    <title lang="en">Sanai Chaughade</title>
-    <desc lang="en">S1 , E248 : Haunted by his past, Jay resists love. But when Sharvari enters his world, fate sparks a clash of ideals, families and fears, pushing two opposites to discover whether love can heal old wounds.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32659244_b_h10_ad.jpg"/>
-  </programme>
-  <programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="zeemarathi">
-    <title lang="en">Dhaktya Sunbai</title>
-    <desc lang="en">S1 , E62 : An orphan girl's beliefs make her fall in love, feel belonged and eventually become a daughter-in-law.</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
-  </programme>
-  <programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="zeemarathi">
+  <programme start="20261129132900 +0000" stop="20261129135900 +0000" channel="zeemarathi">
     <title lang="en">Krushnaichya Leki</title>
     <desc lang="en">S1 , E157 : Facing abandonment and pain, a resilient single mother and her three daughters stand united and strong, weathering life's various challenges with perseverance and grace.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33371774_b_h8_aa.jpg"/>
   </programme>
-  <programme start="20261129140000 +0000" stop="20261129143000 +0000" channel="zeemarathi">
+  <programme start="20261129135900 +0000" stop="20261129142900 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
     <desc lang="en">S1 , E468 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
-  <programme start="20261129143000 +0000" stop="20261129150000 +0000" channel="zeemarathi">
+  <programme start="20261129142900 +0000" stop="20261129145900 +0000" channel="zeemarathi">
     <title lang="en">Deep Jyoti</title>
     <desc lang="en">S1 , E198 : Sulu is utterly dumbfounded by Ganpat's sudden confession. Furthermore, she struggles to accept the shocking truth that Deep loves Jyoti.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32865339_b_h8_ac.jpg"/>
   </programme>
-  <programme start="20261129150000 +0000" stop="20261129153000 +0000" channel="zeemarathi">
+  <programme start="20261129145900 +0000" stop="20261129153000 +0000" channel="zeemarathi">
     <title lang="en">Sanai Chaughade</title>
     <desc lang="en">S1 , E249 : Surrounded by Asavari and Gautam's wedding celebrations, Sharvari and Jay feel a sudden, inexplicable spark between them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32659244_b_h10_ad.jpg"/>
   </programme>
-  <programme start="20261129153000 +0000" stop="20261129160000 +0000" channel="zeemarathi">
+  <programme start="20261129153000 +0000" stop="20261129155900 +0000" channel="zeemarathi">
     <title lang="en">Kamali</title>
     <desc lang="en">S1 , E502 : A courageous kabaddi champion hailing from the countryside of Maharashtra challenges her family's expectations by venturing to Mumbai in pursuit of her aspirations.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30594191_b_h8_ad.jpg"/>
   </programme>
-  <programme start="20261129160000 +0000" stop="20261129173000 +0000" channel="zeemarathi">
+  <programme start="20261129155900 +0000" stop="20261129172900 +0000" channel="zeemarathi">
     <title lang="en">Sa Re Ga Ma Pa 2026</title>
     <desc lang="en">S1 , E28 : Talented vocalists perform on a prominent platform to earn the prestigious title of top musician. Furthermore, these performers seek recognition.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33877715_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261129173000 +0000" stop="20261129180000 +0000" channel="zeemarathi">
-    <title lang="en">Dhaktya Sunbai</title>
-    <desc lang="en">S1 , E62 : An orphan girl's beliefs make her fall in love, feel belonged and eventually become a daughter-in-law.</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
-  </programme>
-  <programme start="20261129180000 +0000" stop="20261129183000 +0000" channel="zeemarathi">
+  <programme start="20261129172900 +0000" stop="20261129175900 +0000" channel="zeemarathi">
     <title lang="en">Sanai Chaughade</title>
     <desc lang="en">S1 , E249 : Surrounded by Asavari and Gautam's wedding celebrations, Sharvari and Jay feel a sudden, inexplicable spark between them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32659244_b_h10_ad.jpg"/>
   </programme>
-  <programme start="20261129183000 +0000" stop="20261129190000 +0000" channel="zeemarathi">
+  <programme start="20261129175900 +0000" stop="20261129182900 +0000" channel="zeemarathi">
+    <title lang="en">Dhaktya Sunbai</title>
+    <desc lang="en">S1 , E3 : Damayanti reprimands her nephew, Chirag. Meanwhile, Godakka counsels her granddaughter, Kimaya, telling her to impress Damayanti.</desc>
+    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
+  </programme>
+  <programme start="20261129182900 +0000" stop="20261129185900 +0000" channel="zeemarathi">
     <title lang="en">Kamali</title>
     <desc lang="en">S1 , E502 : A courageous kabaddi champion hailing from the countryside of Maharashtra challenges her family's expectations by venturing to Mumbai in pursuit of her aspirations.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30594191_b_h8_ad.jpg"/>
   </programme>
-  <programme start="20261129190000 +0000" stop="20261129193000 +0000" channel="zeemarathi">
+  <programme start="20261129185900 +0000" stop="20261129192900 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
     <desc lang="en">S1 , E468 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
-  <programme start="20261129193000 +0000" stop="20261129200000 +0000" channel="zeemarathi">
+  <programme start="20261129192900 +0000" stop="20261129200000 +0000" channel="zeemarathi">
     <title lang="en">Tula Japnar Aahe</title>
     <desc lang="en">S1 , E567 : After Ambika's tragic death, her husband Atharva and daughter Veda are heartbroken. However, her spirit returns to watch over and protect Veda in unseen yet powerful ways.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29492543_b_h10_ad.jpg"/>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261129203000 +0000" channel="zeemarathi">
+  <programme start="20261129200000 +0000" stop="20261129202900 +0000" channel="zeemarathi">
     <title lang="en">Kamali</title>
     <desc lang="en">S1 , E502 : A courageous kabaddi champion hailing from the countryside of Maharashtra challenges her family's expectations by venturing to Mumbai in pursuit of her aspirations.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30594191_b_h8_ad.jpg"/>
   </programme>
-  <programme start="20261129203000 +0000" stop="20261129210000 +0000" channel="zeemarathi">
+  <programme start="20261129202900 +0000" stop="20261129205900 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
     <desc lang="en">S1 , E468 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
-  <programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="zeemarathi">
+  <programme start="20261129205900 +0000" stop="20261129215800 +0000" channel="zeemarathi">
     <title lang="en">Lakshmi Nivas</title>
     <desc lang="en">S1 , E658 : Lakshmi is devastated after Ishita's treachery comes to light. Soon, the Dalvis grow frantic when she does not come back home.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29094815_b_h10_ab.jpg"/>
   </programme>
-  <programme start="20261129220000 +0000" stop="20261129223000 +0000" channel="zeemarathi">
+  <programme start="20261129215800 +0000" stop="20261129222900 +0000" channel="zeemarathi">
     <title lang="en">Devmanus Madhla Adhyay</title>
     <desc lang="en">S1 , E491 : Appa fires a shot at Gopal during a tense confrontation. Meanwhile, Lali becomes wary of Gopal's motives as he pretends to care about Appa's well-being.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30349871_b_h8_ac.jpg"/>
   </programme>
-  <programme start="20261129223000 +0000" stop="20261129230000 +0000" channel="zeemarathi">
+  <programme start="20261129222900 +0000" stop="20261129230000 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
     <desc lang="en">S1 , E468 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
-  <programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="zeemarathi">
+  <programme start="20261129230000 +0000" stop="20261129235900 +0000" channel="zeemarathi">
     <title lang="en">Lakshmi Nivas</title>
     <desc lang="en">S1 , E658 : Lakshmi is devastated after Ishita's treachery comes to light. Soon, the Dalvis grow frantic when she does not come back home.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29094815_b_h10_ab.jpg"/>
   </programme>
-  <programme start="20261130000000 +0000" stop="20261130003000 +0000" channel="zeemarathi">
-    <title lang="en">Tula Japnar Aahe</title>
-    <desc lang="en">S1 , E567 : After Ambika's tragic death, her husband Atharva and daughter Veda are heartbroken. However, her spirit returns to watch over and protect Veda in unseen yet powerful ways.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29492543_b_h10_ad.jpg"/>
+  <programme start="20261129235900 +0000" stop="20261130003000 +0000" channel="zeemarathi">
+    <title lang="en">Veen Doghantali Hi Tutena</title>
+    <desc lang="en">S1 , E567 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261129000000 +0000" stop="20261129000000 +0000" channel="m80moasa">
     <title lang="en">M80 Moosa</title>
