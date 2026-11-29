@@ -1071,10 +1071,15 @@
     <desc lang="en">Two thugs meet Rajiv, who belongs to a respectable family, and want to fix their sister's wedding with him. However, when Rajiv's uncle refuses to the match, a series of hilarious situations occur.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p176589_v_h10_ac.jpg"/>
   </programme>
-  <programme start="20261129222200 +0000" stop="20261130020000 +0000" channel="embollywoodunlimited">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/2KIOKvF9.jpg"/>
+  <programme start="20261129222200 +0000" stop="20261129235600 +0000" channel="embollywoodunlimited">
+    <title lang="en">Mantra</title>
+    <desc lang="en">An Indian proprietor strives to sustain his enterprise against fierce global rivalry. Furthermore, he endeavours to compensate his family for lost time.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p14471993_v_h10_ab.jpg"/>
+  </programme>
+  <programme start="20261129235600 +0000" stop="20261130014600 +0000" channel="embollywoodunlimited">
+    <title lang="en">Break Ke Baad</title>
+    <desc lang="en">Aaliya is not ready for commitment even after a decade-long friendship with Abhay. She remains indifferent when he follows her to Australia but is finally shaken when he announces his wedding.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p8369850_v_h10_aa.jpg"/>
   </programme>
   <programme start="20261129000000 +0000" stop="20261129002600 +0000" channel="sonytv">
     <title lang="en">Indian Game Show With Bharti and Harssh</title>
