@@ -687,9 +687,9 @@
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32235063_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261218003000 +0000" stop="20261218033000 +0000" channel="colorskannada">
-    <title lang="en">Snehitharu</title>
-    <desc lang="en">A group of four friends set out to rescue a young boy who has been kidnapped. However, soon their incompetence leads them in the wrong direction.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p25527828_v_h8_aa.jpg"/>
+    <title lang="en">Snehitaru</title>
+    <desc lang="en">Snehitaru</desc>
+    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/XxiawTGk.jpg"/>
   </programme>
   <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="colorskannada">
     <title lang="en">Sri Gandhada Gudi</title>
@@ -1281,15 +1281,15 @@
     <desc lang="en">After witnessing rampant caste-based injustice in rural India, a diligent and moral police officer wages war against the system.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p16985961_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20261218213000 +0000" stop="20261218230000 +0000" channel="embollywoodunlimited">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/2KIOKvF9.jpg"/>
+  <programme start="20261218213000 +0000" stop="20261218235300 +0000" channel="embollywoodunlimited">
+    <title lang="en">Rocket Gang</title>
+    <desc lang="en">A group of friends visits a new resort, but their excitement is short-lived when they experience supernatural activities and are confronted by the ghosts of some young children.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p24480317_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="embollywoodunlimited">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/2KIOKvF9.jpg"/>
+  <programme start="20261218235300 +0000" stop="20261219021000 +0000" channel="embollywoodunlimited">
+    <title lang="en">Heropanti 2</title>
+    <desc lang="en">A vigilante is sent on a mission by the government to kill enemy troops. However, things go wrong when he's mistaken for the leader of the troops.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p21899602_v_h10_aa.jpg"/>
   </programme>
   <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="sonytv">
     <title lang="en">The Kapil Sharma Show</title>
@@ -2908,7 +2908,7 @@
   </programme>
   <programme start="20261218123000 +0000" stop="20261218130000 +0000" channel="sabtv">
     <title lang="en">Taarak Mehta Ka Ooltah Chashmah</title>
-    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen from his bank account after falling for an AI-generated video.</desc>
+    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen away from his bank account after he falls for an AI-generated video.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12557899_b_h11_ad.jpg"/>
   </programme>
   <programme start="20261218130000 +0000" stop="20261218133000 +0000" channel="sabtv">
@@ -2928,7 +2928,7 @@
   </programme>
   <programme start="20261218143000 +0000" stop="20261218150000 +0000" channel="sabtv">
     <title lang="en">Taarak Mehta Ka Ooltah Chashmah</title>
-    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen from his bank account after falling for an AI-generated video.</desc>
+    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen away from his bank account after he falls for an AI-generated video.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12557899_b_h11_ad.jpg"/>
   </programme>
   <programme start="20261218150000 +0000" stop="20261218153000 +0000" channel="sabtv">
@@ -2948,7 +2948,7 @@
   </programme>
   <programme start="20261218163000 +0000" stop="20261218165900 +0000" channel="sabtv">
     <title lang="en">Taarak Mehta Ka Ooltah Chashmah</title>
-    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen from his bank account after falling for an AI-generated video.</desc>
+    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen away from his bank account after he falls for an AI-generated video.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12557899_b_h11_ad.jpg"/>
   </programme>
   <programme start="20261218165900 +0000" stop="20261218172500 +0000" channel="sabtv">
@@ -2973,7 +2973,7 @@
   </programme>
   <programme start="20261218184300 +0000" stop="20261218190900 +0000" channel="sabtv">
     <title lang="en">Taarak Mehta Ka Ooltah Chashmah</title>
-    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen from his bank account after falling for an AI-generated video.</desc>
+    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen away from his bank account after he falls for an AI-generated video.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12557899_b_h11_ad.jpg"/>
   </programme>
   <programme start="20261218190900 +0000" stop="20261218193500 +0000" channel="sabtv">
@@ -2998,7 +2998,7 @@
   </programme>
   <programme start="20261218205000 +0000" stop="20261218211600 +0000" channel="sabtv">
     <title lang="en">Taarak Mehta Ka Ooltah Chashmah</title>
-    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen from his bank account after falling for an AI-generated video.</desc>
+    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen away from his bank account after he falls for an AI-generated video.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12557899_b_h11_ad.jpg"/>
   </programme>
   <programme start="20261218211600 +0000" stop="20261218214200 +0000" channel="sabtv">
@@ -3023,7 +3023,7 @@
   </programme>
   <programme start="20261218230000 +0000" stop="20261218232600 +0000" channel="sabtv">
     <title lang="en">Taarak Mehta Ka Ooltah Chashmah</title>
-    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen from his bank account after falling for an AI-generated video.</desc>
+    <desc lang="en">S1 , E4896 : Ratan Singh Binjola realises that money has been stolen away from his bank account after he falls for an AI-generated video.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12557899_b_h11_ad.jpg"/>
   </programme>
   <programme start="20261218232600 +0000" stop="20261218235100 +0000" channel="sabtv">
@@ -3711,15 +3711,15 @@
     <desc lang="en">Prakashan schemes to achieve his dream of a luxurious life abroad. However, fate intervenes, derailing his carefully laid plans and altering his trajectory.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p16391692_b_h11_aa.jpg"/>
   </programme>
-  <programme start="20261218191300 +0000" stop="20261218230000 +0000" channel="emsimplysouth">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/GLmMTbx9.jpg"/>
+  <programme start="20261218191300 +0000" stop="20261218215600 +0000" channel="emsimplysouth">
+    <title lang="en">Bachelor</title>
+    <desc lang="en">Confused between lust and love, a modern couple in a live-in relationship faces several hurdles as they struggle through pregnancy dilemmas and familial issues.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p21137989_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219020000 +0000" channel="emsimplysouth">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/GLmMTbx9.jpg"/>
+  <programme start="20261218215600 +0000" stop="20261219000900 +0000" channel="emsimplysouth">
+    <title lang="en">Oru Naal Koothu</title>
+    <desc lang="en">Three women struggle to lead a happy life as they grapple with diverse obstacles stemming from societal expectations and parental pressure regarding their marriage.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12980084_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261218000000 +0000" stop="20261218000000 +0000" channel="zeekeralam">
     <title lang="en">Mangalyam + Valsalyam - Maha Sangamam</title>
@@ -4088,7 +4088,7 @@
   </programme>
   <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="zeetamil">
     <title lang="en">Karthigai Deepam</title>
-    <desc lang="en">S1 , E1300 : Deepa, a talented singer, faces discrimination as she's dusky. But meeting Karthikeyan, a successful businessman, changes her life drastically. Will Deepa be able to stand tall against societal norms?</desc>
+    <desc lang="en">S1 , E1472 : Deepa, a talented woman, faces discrimination due to her complexion. However, her life changes when she meets Karthikeyan, a businessman.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p24166601_b_h8_af.jpg"/>
   </programme>
   <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="zeetamil">
