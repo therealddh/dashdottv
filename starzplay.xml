@@ -2776,45 +2776,35 @@
     <desc lang="en">Flowers Smart Show</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29516539_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="flowersinternational">
-    <title lang="en">Sukhamo Devi</title>
-    <desc lang="en">Devika is in love with Nandagopan, but Karthikeyan forces her to marry him. She elopes with Nandagopan only to get abandoned by him at the temple, which leads her to marry his friend.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29170986_b_h8_ab.jpg"/>
+  <programme start="20261219183000 +0000" stop="20261219200000 +0000" channel="flowersinternational">
+    <title lang="en">Thirupaachi</title>
+    <desc lang="en">Sivagiri, a blacksmith from a village, visits Chennai to meet his sister and her husband. When he sees the city is not a safe residence for commoners, he takes the matter into his own hands.</desc>
+    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UcNLhTLh.jpg"/>
   </programme>
-  <programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="flowersinternational">
-    <title lang="en">Arabia This Week</title>
-    <desc lang="en">Arabia This Week</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29516605_b_h8_ab.jpg"/>
-  </programme>
-  <programme start="20261219193000 +0000" stop="20261219213000 +0000" channel="flowersinternational">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p809737_b_h8_ar.jpg"/>
+  <programme start="20261219200000 +0000" stop="20261219213000 +0000" channel="flowersinternational">
+    <title lang="en">Thirupaachi</title>
+    <desc lang="en">Sivagiri, a blacksmith from a village, visits Chennai to meet his sister and her husband. When he sees the city is not a safe residence for commoners, he takes the matter into his own hands.</desc>
+    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UcNLhTLh.jpg"/>
   </programme>
   <programme start="20261219213000 +0000" stop="20261219220000 +0000" channel="flowersinternational">
     <title lang="en">Mahalakshmi</title>
-    <desc lang="en">Mahalakshmi faces the consequences of her stepfather's actions with strength, while Kannan, who survives an unexpected tragedy, becomes her unexpected support in a journey of survival.</desc>
+    <desc lang="en">S1 , E666 : Mahalakshmi faces the consequences of her stepfather's actions with strength, while Kannan, who survives an unexpected tragedy, becomes her unexpected support in a journey of survival.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29379941_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="flowersinternational">
-    <title lang="en">Sukhamo Devi</title>
-    <desc lang="en">Devika is in love with Nandagopan, but Karthikeyan forces her to marry him. She elopes with Nandagopan only to get abandoned by him at the temple, which leads her to marry his friend.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29170986_b_h8_ab.jpg"/>
+    <title lang="en">Uppum Mulakum</title>
+    <desc lang="en">S3 , E785 : Balachandran and Neelima, who face many challenges to earn a living, aim to successfully fulfil their wish of going to a foreign country.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29171156_b_h8_ad.jpg"/>
   </programme>
-  <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="flowersinternational">
-    <title lang="en">Panchagni</title>
-    <desc lang="en">A restaurant named Pancharatnam is run by five sisters, while their stepmother tries different tactics to close their business.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29170753_b_h8_ab.jpg"/>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="flowersinternational">
-    <title lang="en">Veettile Vilakku</title>
-    <desc lang="en">A mother goes through various struggles and hardships as she battles for her child and motherhood amidst a complex family relationship.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29496588_b_h10_ac.jpg"/>
-  </programme>
-  <programme start="20261219233000 +0000" stop="20261220003000 +0000" channel="flowersinternational">
-    <title lang="en">Top Singers</title>
-    <desc lang="en">Various artists showcase their singing skills in front of the judges and entertain the audience with their performances.</desc>
+  <programme start="20261219223000 +0000" stop="20261220000000 +0000" channel="flowersinternational">
+    <title lang="en">Top Singer 7</title>
+    <desc lang="en">S1 , E88 : </desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UcNLhTLh.jpg"/>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="flowersinternational">
+    <title lang="en">Sukhamo Devi</title>
+    <desc lang="en">S1 , E1133 : Devika is in love with Nandagopan, but Karthikeyan forces her to marry him. She elopes with Nandagopan only to get abandoned by him at the temple, which leads her to marry his friend.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29170986_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261219000000 +0000" stop="20261219000000 +0000" channel="geotv">
     <title lang="en">Bayhiss</title>
