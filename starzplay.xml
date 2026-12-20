@@ -583,7 +583,7 @@
   </programme>
   <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="colorskannada">
     <title lang="en">Agnisakshi</title>
-    <desc lang="en">S1 , E191 : The saga of Sannidhi who sacrifices everything for her husband's happiness even though she is aware that he loves someone else.</desc>
+    <desc lang="en">S1 , E191 : After noticing a liquor bottle in Raju's room, Bhoomi begins to grow deeply suspicious. Meanwhile, Sakshi assembles the scattered clues and exposes his startling true identity as Yuvaraj.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33388729_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="colorskannada">
@@ -603,12 +603,12 @@
   </programme>
   <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="colorskannada">
     <title lang="en">Sri Gandhada Gudi</title>
-    <desc lang="en">S1 , E425 : Chandana marries into a family with a troubled past in order to escape her fate. However, can she restore the family's hope?</desc>
+    <desc lang="en">S1 , E425 : Chandana's family discovers Mutthu's money problems when the contractor insists on repayment. Meanwhile, Bharathi conceals the truth about the incident at the location.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31372046_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="colorskannada">
     <title lang="en">Agnisakshi</title>
-    <desc lang="en">S1 , E191 : The saga of Sannidhi who sacrifices everything for her husband's happiness even though she is aware that he loves someone else.</desc>
+    <desc lang="en">S1 , E191 : After noticing a liquor bottle in Raju's room, Bhoomi begins to grow deeply suspicious. Meanwhile, Sakshi assembles the scattered clues and exposes his startling true identity as Yuvaraj.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33388729_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="colorskannada">
@@ -618,7 +618,7 @@
   </programme>
   <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="colorskannada">
     <title lang="en">Sri Gandhada Gudi</title>
-    <desc lang="en">S1 , E425 : Chandana marries into a family with a troubled past in order to escape her fate. However, can she restore the family's hope?</desc>
+    <desc lang="en">S1 , E425 : Chandana's family discovers Mutthu's money problems when the contractor insists on repayment. Meanwhile, Bharathi conceals the truth about the incident at the location.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31372046_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="colorskannada">
@@ -1001,15 +1001,20 @@
     <desc lang="en">After discovering his father's truth, Krrish must reveal his superpowers to the world and becomes the masked superhero.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p162876_v_h10_ac.jpg"/>
   </programme>
-  <programme start="20261220195800 +0000" stop="20261220230000 +0000" channel="embollywoodunlimited">
+  <programme start="20261220195800 +0000" stop="20261220215100 +0000" channel="embollywoodunlimited">
     <title lang="en">Nh10</title>
     <desc lang="en">While on a road trip, Meera and Arjun witness an honour killing committed by a powerful gangster, Satbir. However, the latter soon starts pursuing the couple to eliminate them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p11587745_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221020000 +0000" channel="embollywoodunlimited">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/2KIOKvF9.jpg"/>
+  <programme start="20261220215100 +0000" stop="20261220232600 +0000" channel="embollywoodunlimited">
+    <title lang="en">Dark Chocolate</title>
+    <desc lang="en">This thriller murder mystery is an adaptation of the real life murder case of Sheena Bora. The discovery of a charred corpse in the woods, leads to a high-profile murder investigation.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p13207369_v_h11_aa.jpg"/>
+  </programme>
+  <programme start="20261220232600 +0000" stop="20261221015500 +0000" channel="embollywoodunlimited">
+    <title lang="en">Hungama 2</title>
+    <desc lang="en">Vani, Aakash's former lover, returns to him and reveals that he is the father of her child. However, things go awry when he rejects her claim and seeks help from his colleague Anjali.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p20717921_v_h8_ab.jpg"/>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="sonytv">
     <title lang="en">Indian Game Show With Bharti and Harssh</title>
@@ -4203,12 +4208,12 @@
   </programme>
   <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="starjalsha">
     <title lang="en">Kumkum</title>
-    <desc lang="en">S1 , E187 : Defying her 'ill-fated' reputation, the resilient widow Kumkum marries Ishan and revitalises their declining leather enterprise. Furthermore, her visionary designs subsequently catalyse this global triumph.</desc>
+    <desc lang="en">S1 , E187 : Ishan becomes curious about Kumkum's identity when she quickly snatches the gun from Raunak's hands. At the same time, Kartik stops the workers from falling into Khokon's trap.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33394825_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="starjalsha">
     <title lang="en">Gangaa</title>
-    <desc lang="en">S1 , E284 : Growing up as an orphan, Gangaa moves through life fighting societal injustice. Later, she crosses paths with Arjun, a righteous cop, which changes the course of her life.</desc>
+    <desc lang="en">S1 , E284 : Arjun makes amends with Ahana by celebrating Christmas night with her. Meanwhile, Gangaa arrives in disguise to apprehend a criminal named Balai.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33318319_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="starjalsha">
