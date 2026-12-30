@@ -159,7 +159,7 @@
   <programme start="20261230023000 +0000" stop="20261230040000 +0000" channel="arydigital">
     <title lang="en">Sarpasand</title>
     <desc lang="en">Sarpasand</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/SFeblxjv.jpg"/>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34758575_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230040000 +0000" stop="20261230063000 +0000" channel="arydigital">
     <title lang="en">Good Morning Pakistan</title>
@@ -214,7 +214,7 @@
   <programme start="20261230180000 +0000" stop="20261230193000 +0000" channel="arydigital">
     <title lang="en">Sarpasand</title>
     <desc lang="en">Sarpasand</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/SFeblxjv.jpg"/>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34758575_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="arydigital">
     <title lang="en">Bulbulay</title>
@@ -378,17 +378,17 @@
   </programme>
   <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="colorshd">
     <title lang="en">Tuu Juliet Jatt Di</title>
-    <desc lang="en">S1 , E409 : Focused Heer encounters privileged Nawab, sparking an unexpected romance. Their journey unfolds amidst challenges, revealing a tale of love intertwined with deception and emotional turmoil.</desc>
+    <desc lang="en">S1 , E409 : A modern love tale filled with cultural flavour, where dreams, misunderstandings and heartfelt moments create a warm story of affection, courage and connection between spirited personalities.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31644915_b_h10_ad.jpg"/>
   </programme>
   <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="colorshd">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E65 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E65 : Mannat asks Kabir to tell the truth about Virat's accident. Meanwhile, Katrina tries to get Kabir's attention, and Reet's teasing makes Mannat angry.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="colorshd">
     <title lang="en">DR. Aarambhi</title>
-    <desc lang="en">S1 , E278 : Bound by marriage, former AIPMT topper Aarambhi clings to a hidden dream, waiting for the spark to ignite her second act.</desc>
+    <desc lang="en">S1 , E278 : Dhruv gets framed by Avantika, but Aarambhi defends him. Later, Dhruv is granted bail for three days and he expresses his gratitude to Aarambhi.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32220715_b_h10_ad.jpg"/>
   </programme>
   <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="colorshd">
@@ -408,7 +408,7 @@
   </programme>
   <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="colorshd">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E282 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E282 : Ketan and Dheeraj rig a concealed lens on Priya and Vishwa, stirring Rajji's quiet unease. Later, catching Vishwa's cruelty towards Priya, Dheeraj charges in to shield her.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230183000 +0000" stop="20261230200000 +0000" channel="colorshd">
@@ -418,7 +418,7 @@
   </programme>
   <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="colorshd">
     <title lang="en">DR. Aarambhi</title>
-    <desc lang="en">S1 , E278 : Bound by marriage, former AIPMT topper Aarambhi clings to a hidden dream, waiting for the spark to ignite her second act.</desc>
+    <desc lang="en">S1 , E278 : Dhruv gets framed by Avantika, but Aarambhi defends him. Later, Dhruv is granted bail for three days and he expresses his gratitude to Aarambhi.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32220715_b_h10_ad.jpg"/>
   </programme>
   <programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="colorshd">
@@ -433,7 +433,7 @@
   </programme>
   <programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="colorshd">
     <title lang="en">Tuu Juliet Jatt Di</title>
-    <desc lang="en">S1 , E409 : Focused Heer encounters privileged Nawab, sparking an unexpected romance. Their journey unfolds amidst challenges, revealing a tale of love intertwined with deception and emotional turmoil.</desc>
+    <desc lang="en">S1 , E409 : A modern love tale filled with cultural flavour, where dreams, misunderstandings and heartfelt moments create a warm story of affection, courage and connection between spirited personalities.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31644915_b_h10_ad.jpg"/>
   </programme>
   <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="colorshd">
@@ -443,7 +443,7 @@
   </programme>
   <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="colorshd">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E65 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E65 : Mannat asks Kabir to tell the truth about Virat's accident. Meanwhile, Katrina tries to get Kabir's attention, and Reet's teasing makes Mannat angry.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230230000 +0000" stop="20261230233000 +0000" channel="colorshd">
@@ -458,7 +458,7 @@
   </programme>
   <programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="colorshd">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E282 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E282 : Ketan and Dheeraj rig a concealed lens on Priya and Vishwa, stirring Rajji's quiet unease. Later, catching Vishwa's cruelty towards Priya, Dheeraj charges in to shield her.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230000000 +0000" stop="20261230020000 +0000" channel="asianethd">
@@ -488,7 +488,7 @@
   </programme>
   <programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="asianethd">
     <title lang="en">Patharamattu</title>
-    <desc lang="en">S1 , E1170 : With the obligation of marrying off her three daughters, a brave mother does her best to find a responsible partner for them.</desc>
+    <desc lang="en">S1 , E1170 : Avantika and Anok's unexpected turn at the resort awakens Nandana's quiet doubts. Meanwhile, a sudden pang seizes Nayana, rattling Kanaka with fresh alarm.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p25472032_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="asianethd">
@@ -548,7 +548,7 @@
   </programme>
   <programme start="20261230143000 +0000" stop="20261230150000 +0000" channel="asianethd">
     <title lang="en">Santhwanam</title>
-    <desc lang="en">S2 , E810 : Sridevi leads a peaceful and happy life with her husband, Balakrishnan, and his siblings. However, the family faces various adversities that challenge their bonding.</desc>
+    <desc lang="en">S2 , E810 : The doctor urges Anandan and Aryan to quickly find a donor for the transplant. Later, Aryan encourages Anandan to keep fighting.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p21612639_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="asianethd">
@@ -563,7 +563,7 @@
   </programme>
   <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="asianethd">
     <title lang="en">Kattathe Kilikoodu</title>
-    <desc lang="en">S1 , E367 : Nidhi wants to escape her destiny, so she marries into a family with a bad reputation. But, in this process she will either bring back their lost hope or lose her own.</desc>
+    <desc lang="en">S1 , E367 : Nidhi expresses her desire to marry Sudheesh as she refuses her parents' requests to return home. Later, Rajeev agrees to the wedding as he is left with no other option.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31653307_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="asianethd">
@@ -573,7 +573,7 @@
   </programme>
   <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="asianethd">
     <title lang="en">Ivar Vivahitharayal</title>
-    <desc lang="en">S1 , E156 : Bhoomi returns to her biological residence under a binding contract without realizing her true lineage. Confronted by formidable adversaries, she consequently battles to safeguard her love and reclaim her genuine identity.</desc>
+    <desc lang="en">S1 , E156 : Bhavani struggles with treatment while faking illness to escape police exposure. Elsewhere, Bhoomi brings Ambika home after her release, where Ajay surprises them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33275383_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="asianethd">
@@ -583,7 +583,7 @@
   </programme>
   <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="asianethd">
     <title lang="en">Ee Puzhayum Kadannu</title>
-    <desc lang="en">S1 , E245 : A middle-class family's happiness is shattered by the sudden death of the father, Aravindan. Now, his daughters must navigate life's conflicts to find a path to hope.</desc>
+    <desc lang="en">S1 , E245 : Kaveri arrives at the resort and checks in after Naren drops her off. Meanwhile, Kailas picks up Ragini, but their car breaks down on the way.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32308078_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="asianethd">
@@ -603,12 +603,12 @@
   </programme>
   <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="asianethd">
     <title lang="en">Ivar Vivahitharayal</title>
-    <desc lang="en">S1 , E156 : Bhoomi returns to her biological residence under a binding contract without realizing her true lineage. Confronted by formidable adversaries, she consequently battles to safeguard her love and reclaim her genuine identity.</desc>
+    <desc lang="en">S1 , E156 : Bhavani struggles with treatment while faking illness to escape police exposure. Elsewhere, Bhoomi brings Ambika home after her release, where Ajay surprises them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33275383_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230230000 +0000" stop="20261230233000 +0000" channel="asianethd">
     <title lang="en">Ee Puzhayum Kadannu</title>
-    <desc lang="en">S1 , E245 : A middle-class family's happiness is shattered by the sudden death of the father, Aravindan. Now, his daughters must navigate life's conflicts to find a path to hope.</desc>
+    <desc lang="en">S1 , E245 : Kaveri arrives at the resort and checks in after Naren drops her off. Meanwhile, Kailas picks up Ragini, but their car breaks down on the way.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32308078_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230233000 +0000" stop="20261231020000 +0000" channel="asianethd">
@@ -698,7 +698,7 @@
   </programme>
   <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="colorskannada">
     <title lang="en">Muddu Sose</title>
-    <desc lang="en">S1 , E603 : Vidya's dream of becoming a doctor is threatened when her father decides to get her married. Unfortunately, her father-in-law also believes that women should not pursue education.</desc>
+    <desc lang="en">S1 , E603 : Aishwarya weighs a significant decision about her upcoming wedding out of concern for Vidya. Meanwhile, Eshwari's plans face complications as Shivaramegowda reflects on his earlier choices.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29992770_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230060000 +0000" stop="20261230063000 +0000" channel="colorskannada">
@@ -738,7 +738,7 @@
   </programme>
   <programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="colorskannada">
     <title lang="en">Pavithra Bandhana</title>
-    <desc lang="en">S1 , E269 : Fate leads Pavithra to an unexpected encounter at Amma's Coffee shop, oblivious to the peril around her. Her life takes a dramatic turn when an unforeseen marriage to Dev abruptly alters her destiny.</desc>
+    <desc lang="en">S1 , E269 : As their plans collapse, Manoj confronts Namrata about their failed schemes. Meanwhile, Dev finds it difficult to express his growing feelings for Pavithra.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32260804_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="colorskannada">
@@ -748,7 +748,7 @@
   </programme>
   <programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="colorskannada">
     <title lang="en">Muddu Sose</title>
-    <desc lang="en">S1 , E604 : Vidya's dream of becoming a doctor is threatened when her father decides to get her married. Unfortunately, her father-in-law also believes that women should not pursue education.</desc>
+    <desc lang="en">S1 , E604 : Eshwari's scheme to sedate Vidya recoils when Vidya quietly swaps the dose onto her. Meanwhile, Bhadra holds firm against Aishwarya's bid to commit Vidya to a care centre.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29992770_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230143000 +0000" stop="20261230150000 +0000" channel="colorskannada">
@@ -763,12 +763,12 @@
   </programme>
   <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="colorskannada">
     <title lang="en">Nandagokula</title>
-    <desc lang="en">S1 , E414 : Nandakumar shares a close relationship with his family. However, when enemies threaten his loved ones, can he stop his family from breaking apart?</desc>
+    <desc lang="en">S1 , E414 : Priya confessed that she deceived Madhava's family by lying about her qualifications. Later, Madhava shared his resentment.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30380510_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="colorskannada">
     <title lang="en">Saraswathi Chandra</title>
-    <desc lang="en">S1 , E3 : After growing up in care, Sarasu works as a maid in her birth mother's home, hiding her identity to protect the family.</desc>
+    <desc lang="en">S1 , E3 : Chandu takes part in Sakkavva's birthday celebration. Later, she suddenly faints, revealing a serious liver condition.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/XxiawTGk.jpg"/>
   </programme>
   <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="colorskannada">
@@ -783,7 +783,7 @@
   </programme>
   <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="colorskannada">
     <title lang="en">Pavithra Bandhana</title>
-    <desc lang="en">S1 , E269 : Fate leads Pavithra to an unexpected encounter at Amma's Coffee shop, oblivious to the peril around her. Her life takes a dramatic turn when an unforeseen marriage to Dev abruptly alters her destiny.</desc>
+    <desc lang="en">S1 , E269 : As their plans collapse, Manoj confronts Namrata about their failed schemes. Meanwhile, Dev finds it difficult to express his growing feelings for Pavithra.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32260804_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="colorskannada">
@@ -793,7 +793,7 @@
   </programme>
   <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="colorskannada">
     <title lang="en">Muddu Sose</title>
-    <desc lang="en">S1 , E604 : Vidya's dream of becoming a doctor is threatened when her father decides to get her married. Unfortunately, her father-in-law also believes that women should not pursue education.</desc>
+    <desc lang="en">S1 , E604 : Eshwari's scheme to sedate Vidya recoils when Vidya quietly swaps the dose onto her. Meanwhile, Bhadra holds firm against Aishwarya's bid to commit Vidya to a care centre.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29992770_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="colorskannada">
@@ -808,12 +808,12 @@
   </programme>
   <programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="colorskannada">
     <title lang="en">Nandagokula</title>
-    <desc lang="en">S1 , E414 : Nandakumar shares a close relationship with his family. However, when enemies threaten his loved ones, can he stop his family from breaking apart?</desc>
+    <desc lang="en">S1 , E414 : Priya confessed that she deceived Madhava's family by lying about her qualifications. Later, Madhava shared his resentment.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30380510_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="colorskannada">
     <title lang="en">Pavithra Bandhana</title>
-    <desc lang="en">S1 , E269 : Fate leads Pavithra to an unexpected encounter at Amma's Coffee shop, oblivious to the peril around her. Her life takes a dramatic turn when an unforeseen marriage to Dev abruptly alters her destiny.</desc>
+    <desc lang="en">S1 , E269 : As their plans collapse, Manoj confronts Namrata about their failed schemes. Meanwhile, Dev finds it difficult to express his growing feelings for Pavithra.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32260804_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="colorskannada">
@@ -828,7 +828,7 @@
   </programme>
   <programme start="20261230230000 +0000" stop="20261230233000 +0000" channel="colorskannada">
     <title lang="en">Muddu Sose</title>
-    <desc lang="en">S1 , E604 : Vidya's dream of becoming a doctor is threatened when her father decides to get her married. Unfortunately, her father-in-law also believes that women should not pursue education.</desc>
+    <desc lang="en">S1 , E604 : Eshwari's scheme to sedate Vidya recoils when Vidya quietly swaps the dose onto her. Meanwhile, Bhadra holds firm against Aishwarya's bid to commit Vidya to a care centre.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29992770_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="colorskannada">
@@ -846,57 +846,57 @@
     <desc lang="en">S1 , E497 : Baba Ramdev emphasises the importance of yoga and demonstrates various asanas and breathing exercises that enable one to lead a healthy and stress-free life.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p28747290_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261230002700 +0000" stop="20261230023000 +0000" channel="zeebangla">
+  <programme start="20261230002700 +0000" stop="20261230023100 +0000" channel="zeebangla">
     <title lang="en">Saving Account</title>
     <desc lang="en">Abhimanyu Sen enters a bank and holds people hostage. Later, when the police get involved, he puts forth eight demands in order for the hostages to be released.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29905234_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20261230023000 +0000" stop="20261230030000 +0000" channel="zeebangla">
+  <programme start="20261230023100 +0000" stop="20261230030000 +0000" channel="zeebangla">
     <title lang="en">Sakaler Sure</title>
     <desc lang="en">S1 , E226 : Talented singers and artists perform some of the most popular devotional and folk songs of Bengali music and enthral the audience with their performance.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29905543_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20261230030000 +0000" stop="20261230033000 +0000" channel="zeebangla">
+  <programme start="20261230030000 +0000" stop="20261230032500 +0000" channel="zeebangla">
     <title lang="en">Sakaler Sure</title>
     <desc lang="en">S1 , E245 : Bengali artists love devotional and folk songs. These songs inspire singers and audiences alike. They celebrate culture and faith, creating a shared experience.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29905543_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20261230033000 +0000" stop="20261230060000 +0000" channel="zeebangla">
+  <programme start="20261230032500 +0000" stop="20261230055000 +0000" channel="zeebangla">
     <title lang="en">Chaowa Pawa</title>
     <desc lang="en">Best friends Arun and Deb promise to get married on the same day, but the former gets into an accident. When he asks to see his fiancé for the last time, Deb sacrifices his love to fulfil the wish.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p14621498_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20261230060000 +0000" stop="20261230083000 +0000" channel="zeebangla">
+  <programme start="20261230055000 +0000" stop="20261230082600 +0000" channel="zeebangla">
     <title lang="en">Boumar Banabash</title>
     <desc lang="en">A royal couple faces divine punishment as the wife endures exile while the prince grapples with a mysterious curse that threatens both love and destiny.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29901871_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261230083000 +0000" stop="20261230113000 +0000" channel="zeebangla">
+  <programme start="20261230082600 +0000" stop="20261230113000 +0000" channel="zeebangla">
     <title lang="en">Aakrosh</title>
     <desc lang="en">Two detectives investigate the disappearance of three medical students in a small village, but their search is hampered by corrupt local authorities.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p8349142_v_h11_aa.jpg"/>
   </programme>
-  <programme start="20261230113000 +0000" stop="20261230143000 +0000" channel="zeebangla">
+  <programme start="20261230113000 +0000" stop="20261230142800 +0000" channel="zeebangla">
     <title lang="en">Pratisodh</title>
     <desc lang="en">Ranjan is sent to jail under false allegations by his uncle. However, he strives to take revenge and teach his uncle a lesson.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29857217_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20261230143000 +0000" stop="20261230173000 +0000" channel="zeebangla">
+  <programme start="20261230142800 +0000" stop="20261230172800 +0000" channel="zeebangla">
     <title lang="en">Baba Keno Chakar</title>
     <desc lang="en">When Rajnarayan asks his son to help out with the expenses for his sister's wedding, he refuses. As a result, he is forced to go from pillar to post to make ends meet.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p14820951_v_h10_ab.jpg"/>
   </programme>
-  <programme start="20261230173000 +0000" stop="20261230200000 +0000" channel="zeebangla">
+  <programme start="20261230172800 +0000" stop="20261230195600 +0000" channel="zeebangla">
     <title lang="en">Sonar Kella</title>
     <desc lang="en">Private detective Feluda and his cousin, Topshe, are hired by a worried father to protect Mukul, his son, who is with a parapsychologist to find a treasure that he recalls from his past life.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p8624894_b_h10_ab.jpg"/>
   </programme>
-  <programme start="20261230200000 +0000" stop="20261230220000 +0000" channel="zeebangla">
+  <programme start="20261230195600 +0000" stop="20261230215900 +0000" channel="zeebangla">
     <title lang="en">Amrapali</title>
     <desc lang="en">After a failed conquest, Emperor Ajatashatru pretends to be a soldier in the enemy's army to weaken them from the inside. However, he falls in love with Amrapali by faking his identity.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p11125272_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20261230220000 +0000" stop="20261230233000 +0000" channel="zeebangla">
+  <programme start="20261230215900 +0000" stop="20261230233000 +0000" channel="zeebangla">
     <title lang="en">Antarale</title>
     <desc lang="en">A newlywed woman, who is forcibly married, kills her husband during an argument. Later, she calls her boyfriend to help her clear the body.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30702129_b_h10_ab.jpg"/>
@@ -1343,7 +1343,7 @@
   </programme>
   <programme start="20261230063000 +0000" stop="20261230080000 +0000" channel="sonytv">
     <title lang="en">Kaun Banega Crorepati</title>
-    <desc lang="en">S18 , E92 : Host Amitabh Bachchan asks a series of questions to several contestants to test their general knowledge and give them a chance to win a cash prize.</desc>
+    <desc lang="en">S18 , E92 : Prince takes the hot seat, ready to test his knowledge and answer challenging questions as he competes for the ultimate prize.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33766470_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="sonytv">
@@ -1378,7 +1378,7 @@
   </programme>
   <programme start="20261230130000 +0000" stop="20261230143000 +0000" channel="sonytv">
     <title lang="en">Kaun Banega Crorepati</title>
-    <desc lang="en">S18 , E92 : Host Amitabh Bachchan asks a series of questions to several contestants to test their general knowledge and give them a chance to win a cash prize.</desc>
+    <desc lang="en">S18 , E92 : Prince takes the hot seat, ready to test his knowledge and answer challenging questions as he competes for the ultimate prize.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33766470_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230143000 +0000" stop="20261230150000 +0000" channel="sonytv">
@@ -1463,7 +1463,7 @@
   </programme>
   <programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="starplushd">
     <title lang="en">Sayoneee</title>
-    <desc lang="en">S1 , E98 : Raised in an orphanage, Saanvi harbours a deep wish to reunite with her mother, Maya. Will they ever get to mend their relationship?</desc>
+    <desc lang="en">S1 , E98 : Aditya opens up about the real reason behind Saanvi's departure. Meanwhile, an upset Kabir brings her back after she gives her word to be completely honest with him going forward.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34140797_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="starplushd">
@@ -1498,7 +1498,7 @@
   </programme>
   <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="starplushd">
     <title lang="en">Sayoneee</title>
-    <desc lang="en">S1 , E98 : Raised in an orphanage, Saanvi harbours a deep wish to reunite with her mother, Maya. Will they ever get to mend their relationship?</desc>
+    <desc lang="en">S1 , E98 : Aditya opens up about the real reason behind Saanvi's departure. Meanwhile, an upset Kabir brings her back after she gives her word to be completely honest with him going forward.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34140797_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="starplushd">
@@ -1533,7 +1533,7 @@
   </programme>
   <programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="starplushd">
     <title lang="en">Sayoneee</title>
-    <desc lang="en">S1 , E98 : Raised in an orphanage, Saanvi harbours a deep wish to reunite with her mother, Maya. Will they ever get to mend their relationship?</desc>
+    <desc lang="en">S1 , E98 : Aditya opens up about the real reason behind Saanvi's departure. Meanwhile, an upset Kabir brings her back after she gives her word to be completely honest with him going forward.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34140797_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="starplushd">
@@ -1568,7 +1568,7 @@
   </programme>
   <programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="starplushd">
     <title lang="en">Sayoneee</title>
-    <desc lang="en">S1 , E98 : Raised in an orphanage, Saanvi harbours a deep wish to reunite with her mother, Maya. Will they ever get to mend their relationship?</desc>
+    <desc lang="en">S1 , E98 : Aditya opens up about the real reason behind Saanvi's departure. Meanwhile, an upset Kabir brings her back after she gives her word to be completely honest with him going forward.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34140797_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="starplushd">
@@ -1603,7 +1603,7 @@
   </programme>
   <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="starplushd">
     <title lang="en">Sayoneee</title>
-    <desc lang="en">S1 , E99 : Raised in an orphanage, Saanvi harbours a deep wish to reunite with her mother, Maya. Will they ever get to mend their relationship?</desc>
+    <desc lang="en">S1 , E99 : Kabir questions Anita and Madhuri following Saanvi's claims. Meanwhile, heated disputes erupt within the household, leading to shifting allegiances among the family.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34140797_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="starplushd">
@@ -1623,7 +1623,7 @@
   </programme>
   <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="starplushd">
     <title lang="en">Dil Ki Bewafaiyaan</title>
-    <desc lang="en">S1 , E37 : A middle-aged man yearns for a deeper connection and desperately tries to ignite a passionate spark within his comfortable but mundane marriage.</desc>
+    <desc lang="en">S1 , E37 : Janaki and Kamna receive sarees, but they get mixed up, leaving Kamna wearing Janaki's saree. Meanwhile, Prisha relives the memory of her cancelled wedding.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34616200_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="starplushd">
@@ -1638,7 +1638,7 @@
   </programme>
   <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="starplushd">
     <title lang="en">Kyunki Rishton Ke Bhi Roop Badalte Hain</title>
-    <desc lang="en">S1 , E285 : After leaving Akshay and Madhavi at the boarding school, an emotional Vrinda takes over as the new boss of the Jamshedpur plant.</desc>
+    <desc lang="en">S1 , E285 : Hemant rushes to help Noina when she suddenly faints. Meanwhile, Vrinda tries to uplift Angad's mood.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32915623_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="starplushd">
@@ -2933,17 +2933,17 @@
   </programme>
   <programme start="20261230110000 +0000" stop="20261230113000 +0000" channel="sabtv">
     <title lang="en">Kyunki Papa Kehte Hain</title>
-    <desc lang="en">S1 , E85 : Pawan lovingly protects his four younger siblings after sudden parental loss, despite severe financial struggle. Furthermore, strict relatives force traditional values upon these resilient children.</desc>
+    <desc lang="en">S1 , E85 : The Santa mystery deepens as a thief hides among three Santas. Meanwhile, can Pawan catch him before he escapes?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34126806_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="sabtv">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E181 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E181 : When the friends of Kanha cry for help, he urges Dau to use his strength to save everyone. Soon, he sets a plan in motion to rescue them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="sabtv">
     <title lang="en">Lo Chudail Chali Sasural</title>
-    <desc lang="en">S1 , E36 : Urvashi, a witch, renounces supernatural powers in order to marry Aarav, a human. However, when she uses her magic to fix small accidents, her spells backfire, leading to chaos.</desc>
+    <desc lang="en">S1 , E36 : Aarav requests Vimla to let Urvashi cut the ribbon at their new shop's inauguration. Subsequently, will Vimla agree?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34477944_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="sabtv">
@@ -2958,12 +2958,12 @@
   </programme>
   <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="sabtv">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E181 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E181 : When the friends of Kanha cry for help, he urges Dau to use his strength to save everyone. Soon, he sets a plan in motion to rescue them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="sabtv">
     <title lang="en">Lo Chudail Chali Sasural</title>
-    <desc lang="en">S1 , E36 : Urvashi, a witch, renounces supernatural powers in order to marry Aarav, a human. However, when she uses her magic to fix small accidents, her spells backfire, leading to chaos.</desc>
+    <desc lang="en">S1 , E36 : Aarav requests Vimla to let Urvashi cut the ribbon at their new shop's inauguration. Subsequently, will Vimla agree?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34477944_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230143000 +0000" stop="20261230150000 +0000" channel="sabtv">
@@ -2973,17 +2973,17 @@
   </programme>
   <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="sabtv">
     <title lang="en">Kyunki Papa Kehte Hain</title>
-    <desc lang="en">S1 , E85 : Pawan lovingly protects his four younger siblings after sudden parental loss, despite severe financial struggle. Furthermore, strict relatives force traditional values upon these resilient children.</desc>
+    <desc lang="en">S1 , E85 : The Santa mystery deepens as a thief hides among three Santas. Meanwhile, can Pawan catch him before he escapes?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34126806_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="sabtv">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E181 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E181 : When the friends of Kanha cry for help, he urges Dau to use his strength to save everyone. Soon, he sets a plan in motion to rescue them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="sabtv">
     <title lang="en">Lo Chudail Chali Sasural</title>
-    <desc lang="en">S1 , E36 : Urvashi, a witch, renounces supernatural powers in order to marry Aarav, a human. However, when she uses her magic to fix small accidents, her spells backfire, leading to chaos.</desc>
+    <desc lang="en">S1 , E36 : Aarav requests Vimla to let Urvashi cut the ribbon at their new shop's inauguration. Subsequently, will Vimla agree?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34477944_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230163000 +0000" stop="20261230165900 +0000" channel="sabtv">
@@ -2998,17 +2998,17 @@
   </programme>
   <programme start="20261230172500 +0000" stop="20261230175100 +0000" channel="sabtv">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E181 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E181 : When the friends of Kanha cry for help, he urges Dau to use his strength to save everyone. Soon, he sets a plan in motion to rescue them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230175100 +0000" stop="20261230181700 +0000" channel="sabtv">
     <title lang="en">Lo Chudail Chali Sasural</title>
-    <desc lang="en">S1 , E36 : Urvashi, a witch, renounces supernatural powers in order to marry Aarav, a human. However, when she uses her magic to fix small accidents, her spells backfire, leading to chaos.</desc>
+    <desc lang="en">S1 , E36 : Aarav requests Vimla to let Urvashi cut the ribbon at their new shop's inauguration. Subsequently, will Vimla agree?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34477944_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230181700 +0000" stop="20261230184300 +0000" channel="sabtv">
     <title lang="en">Kyunki Papa Kehte Hain</title>
-    <desc lang="en">S1 , E85 : Pawan lovingly protects his four younger siblings after sudden parental loss, despite severe financial struggle. Furthermore, strict relatives force traditional values upon these resilient children.</desc>
+    <desc lang="en">S1 , E85 : The Santa mystery deepens as a thief hides among three Santas. Meanwhile, can Pawan catch him before he escapes?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34126806_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230184300 +0000" stop="20261230190900 +0000" channel="sabtv">
@@ -3023,17 +3023,17 @@
   </programme>
   <programme start="20261230193500 +0000" stop="20261230200100 +0000" channel="sabtv">
     <title lang="en">Lo Chudail Chali Sasural</title>
-    <desc lang="en">S1 , E36 : Urvashi, a witch, renounces supernatural powers in order to marry Aarav, a human. However, when she uses her magic to fix small accidents, her spells backfire, leading to chaos.</desc>
+    <desc lang="en">S1 , E36 : Aarav requests Vimla to let Urvashi cut the ribbon at their new shop's inauguration. Subsequently, will Vimla agree?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34477944_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230200100 +0000" stop="20261230202700 +0000" channel="sabtv">
     <title lang="en">Kyunki Papa Kehte Hain</title>
-    <desc lang="en">S1 , E85 : Pawan lovingly protects his four younger siblings after sudden parental loss, despite severe financial struggle. Furthermore, strict relatives force traditional values upon these resilient children.</desc>
+    <desc lang="en">S1 , E85 : The Santa mystery deepens as a thief hides among three Santas. Meanwhile, can Pawan catch him before he escapes?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34126806_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230202700 +0000" stop="20261230205300 +0000" channel="sabtv">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E181 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E181 : When the friends of Kanha cry for help, he urges Dau to use his strength to save everyone. Soon, he sets a plan in motion to rescue them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230205300 +0000" stop="20261230211900 +0000" channel="sabtv">
@@ -3048,17 +3048,17 @@
   </programme>
   <programme start="20261230214500 +0000" stop="20261230221100 +0000" channel="sabtv">
     <title lang="en">Kyunki Papa Kehte Hain</title>
-    <desc lang="en">S1 , E85 : Pawan lovingly protects his four younger siblings after sudden parental loss, despite severe financial struggle. Furthermore, strict relatives force traditional values upon these resilient children.</desc>
+    <desc lang="en">S1 , E85 : The Santa mystery deepens as a thief hides among three Santas. Meanwhile, can Pawan catch him before he escapes?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34126806_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230221100 +0000" stop="20261230223600 +0000" channel="sabtv">
     <title lang="en">Lo Chudail Chali Sasural</title>
-    <desc lang="en">S1 , E36 : Urvashi, a witch, renounces supernatural powers in order to marry Aarav, a human. However, when she uses her magic to fix small accidents, her spells backfire, leading to chaos.</desc>
+    <desc lang="en">S1 , E36 : Aarav requests Vimla to let Urvashi cut the ribbon at their new shop's inauguration. Subsequently, will Vimla agree?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34477944_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230223600 +0000" stop="20261230230200 +0000" channel="sabtv">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E181 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E181 : When the friends of Kanha cry for help, he urges Dau to use his strength to save everyone. Soon, he sets a plan in motion to rescue them.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230230200 +0000" stop="20261230232800 +0000" channel="sabtv">
@@ -3068,7 +3068,7 @@
   </programme>
   <programme start="20261230232800 +0000" stop="20261230235400 +0000" channel="sabtv">
     <title lang="en">Kyunki Papa Kehte Hain</title>
-    <desc lang="en">S1 , E85 : Pawan lovingly protects his four younger siblings after sudden parental loss, despite severe financial struggle. Furthermore, strict relatives force traditional values upon these resilient children.</desc>
+    <desc lang="en">S1 , E85 : The Santa mystery deepens as a thief hides among three Santas. Meanwhile, can Pawan catch him before he escapes?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34126806_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230235400 +0000" stop="20261231003000 +0000" channel="sabtv">
@@ -3736,20 +3736,20 @@
     <desc lang="en">Sara is an associate director who dreams of becoming an independent filmmaker. She finds a resonating partner in Jeevan, and the couple tries to defy the societal norm of having children.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29410406_v_h8_aa.jpg"/>
   </programme>
-  <programme start="20261230170000 +0000" stop="20261230200000 +0000" channel="emsimplysouth">
+  <programme start="20261230170000 +0000" stop="20261230194800 +0000" channel="emsimplysouth">
     <title lang="en">Sardar</title>
     <desc lang="en">Son of a disgraced spy, Inspector Vijay Prakash must race against the clock to stop a mysterious water company from producing and spreading toxic water across the nation.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p23100748_b_h10_ab.jpg"/>
   </programme>
-  <programme start="20261230200000 +0000" stop="20261230230000 +0000" channel="emsimplysouth">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
+  <programme start="20261230194800 +0000" stop="20261230215200 +0000" channel="emsimplysouth">
+    <title lang="en">I Am Kathalan</title>
+    <desc lang="en">Upon being humiliated by his former girlfriend's father, Vishnu hacks into his company to take revenge. However, his plan for vengeance slowly takes an unexpected turn.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/GLmMTbx9.jpg"/>
   </programme>
-  <programme start="20261230230000 +0000" stop="20261231020000 +0000" channel="emsimplysouth">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/GLmMTbx9.jpg"/>
+  <programme start="20261230215200 +0000" stop="20261231001800 +0000" channel="emsimplysouth">
+    <title lang="en">Paayum Oli Nee Yenakku</title>
+    <desc lang="en">A young entrepreneur with nyctalopia faces troubles when he plans his cousin's wedding. With only his auditory senses to support him, he must get to the root of his problems.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p25065350_v_h10_aa.jpg"/>
   </programme>
   <programme start="20261230000000 +0000" stop="20261230000000 +0000" channel="zeekeralam">
     <title lang="en">Mangalyam + Valsalyam - Maha Sangamam</title>
@@ -3986,12 +3986,12 @@
     <desc lang="en">The host showcases the features of a variety of products manufactured by renowned brands that can be purchased from the comfort of one's home.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/klN7lrpJ.jpg"/>
   </programme>
-  <programme start="20261230013000 +0000" stop="20261230023000 +0000" channel="zeetamil">
+  <programme start="20261230013000 +0000" stop="20261230023300 +0000" channel="zeetamil">
     <title lang="en">Olimayamana Ethirkaalam</title>
-    <desc lang="en">S1 , E5989 : Every morning, viewers can start their day with a spiritual show. Shri Harikeshanallur tells the future. Bhavani Senthil gives advice for healthy living.</desc>
+    <desc lang="en">S1 , E5989 : The show takes viewers on a spiritual journey every morning. Shri Harikeshanallur predicts the day while Bhavani Senthil shares tips on how to lead a healthy life.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p11071709_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261230023000 +0000" stop="20261230030000 +0000" channel="zeetamil">
+  <programme start="20261230023300 +0000" stop="20261230030000 +0000" channel="zeetamil">
     <title lang="en">Chennaiyil Thiruvaiyaru</title>
     <desc lang="en">S1 , E3 : An event recreating the atmosphere of Thiruvaiyaru in Chennai. Non-stop music by various artists, including leading musicians Sudha Ragunathan, Nithyashree Mahadevan and Sowmya.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/klN7lrpJ.jpg"/>
@@ -4218,142 +4218,142 @@
   </programme>
   <programme start="20261230003000 +0000" stop="20261230010000 +0000" channel="zeemarathi">
     <title lang="en">Kamali</title>
-    <desc lang="en">S1 , E529 : A courageous kabaddi champion hailing from the countryside of Maharashtra challenges her family's expectations by venturing to Mumbai in pursuit of her aspirations.</desc>
+    <desc lang="en">S1 , E9 : Before leaving for Mumbai with Ningi, Kamali confides her pain to Saru. Saru sets out to stop her, but Aaba's sudden illness ends in loss, forcing Saru to complete the last rites.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30594191_b_h8_ad.jpg"/>
   </programme>
   <programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="zeemarathi">
     <title lang="en">Calvary Swar</title>
-    <desc lang="en">S1 , E90 : A renowned religious scholar delivers a discourse describing Jesus's crucifixion and encourages followers to lead a pious life.</desc>
+    <desc lang="en">S1 , E88 : A religious leader wants everyone to feel God's love. He thinks reading the Bible every day can help. He encourages people to do this so they can feel closer to God.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p12898900_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230013000 +0000" stop="20261230023000 +0000" channel="zeemarathi">
     <title lang="en">Vedh Bhavishyacha 20</title>
-    <desc lang="en">S1 , E2390 : An astrologer predicts futures based on zodiac signs and planetary motions, and narrates tales from ancient Hindu scriptures.</desc>
+    <desc lang="en">S1 , E29 : An astrologer predicts futures based on zodiac signs and planetary motions, and narrates tales from ancient Hindu scriptures.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29121663_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230023000 +0000" stop="20261230030000 +0000" channel="zeemarathi">
     <title lang="en">Taarini</title>
-    <desc lang="en">S1 , E478 : Taarini leads a dual life to avenge her mum whilst grappling with harsh truths that test her resolve as both dutiful daughter and daring undercover cop.</desc>
+    <desc lang="en">S1 , E10 : The Belsare and Khandekar families meet to finalise Nishita and Yuvraj's wedding. As Taarini comforts a hurt Sumi, Yuvraj receives a threatening phone call.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905426_b_h10_ac.jpg"/>
   </programme>
-  <programme start="20261230030000 +0000" stop="20261230033000 +0000" channel="zeemarathi">
+  <programme start="20261230030000 +0000" stop="20261230033200 +0000" channel="zeemarathi">
     <title lang="en">Ichhadhari Naagin</title>
-    <desc lang="en">S1 , E15 : Caught between duty and desire, a shape-shifting serpent struggles to decide her path. She must ultimately choose between seeking revenge and pursuing a forbidden love.</desc>
+    <desc lang="en">S1 , E1 : Nagraj and his daughter, Amruta, journey into the mortal realm carrying the Nagmani to observe a sacred festival.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
-  <programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="zeemarathi">
+  <programme start="20261230033200 +0000" stop="20261230040000 +0000" channel="zeemarathi">
     <title lang="en">Home Minister</title>
-    <desc lang="en">S1 , E106 : Dynamic women compete in exciting games and fun household challenges in Home Minister 2026, bringing endless laughs and heartwarming family entertainment to viewers.</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
+    <desc lang="en">S1 , E3 : The host visits homemakers from across Maharashtra and challenges them to a series of fun games and gives them a chance to complete all the tasks and win the grand prize.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32089469_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="zeemarathi">
     <title lang="en">Sanai Chaughade</title>
-    <desc lang="en">S1 , E202 : Weighed down by his past, Jay rejects the idea of love. But Sharvari comes into his life and destiny ignites a conflict of beliefs, compelling them to explore if they can mend past scars with love.</desc>
+    <desc lang="en">S1 , E12 : Jayraj locks his heart away to escape a painful past. But everything changes when he meets Sharvari. Can these two opposites overcome family drama and fear to find healing?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32659244_b_h10_ad.jpg"/>
   </programme>
   <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="zeemarathi">
     <title lang="en">Dhaktya Sunbai</title>
-    <desc lang="en">S1 , E28 : An orphan girl's beliefs make her fall in love, feel belonged and eventually become a daughter-in-law.</desc>
+    <desc lang="en">S1 , E6 : During the sacred Janmashtami puja at the temple, Radhika plunges into a deep well, sending Vedant racing to the scene just in time.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
   <programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="zeemarathi">
     <title lang="en">Ichhadhari Naagin</title>
-    <desc lang="en">S1 , E15 : Caught between duty and desire, a shape-shifting serpent struggles to decide her path. She must ultimately choose between seeking revenge and pursuing a forbidden love.</desc>
+    <desc lang="en">S1 , E1 : Nagraj and his daughter, Amruta, journey into the mortal realm carrying the Nagmani to observe a sacred festival.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
   <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="zeemarathi">
     <title lang="en">Deep Jyoti</title>
-    <desc lang="en">S1 , E202 : Three sisters marry into a powerful family. Jyoti is caught in a web of betrayal and revenge, struggling to survive a volatile marriage to the dangerous Deep.</desc>
+    <desc lang="en">S1 , E8 : Jyoti refuses to accept the accused Pandu as the true offender. Upon arriving at the police station, a wounded Purushottam promises to deliver justice after being confronted by her harsh words.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32865339_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230060000 +0000" stop="20261230063000 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
-    <desc lang="en">S1 , E167 : Swanandi and Samar marry for convenience. Over time, their bond deepens with trust, love and understanding, proving that love can grow unexpectedly.</desc>
+    <desc lang="en">S1 , E9 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230063000 +0000" stop="20261230070000 +0000" channel="zeemarathi">
     <title lang="en">Yetech Ata Mi Nandayala</title>
-    <desc lang="en">S1 , E22 : Unexpected circumstances unite Pooja and Abhijeet in a sudden bond. However, Thakubai swears to hold ultimate authority over their future.</desc>
+    <desc lang="en">S1 , E1 : The villagers celebrate the passing of Thakubai, an arrogant landlord. However, her funeral proceedings take an unexpected and shocking turn.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34752296_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230070000 +0000" stop="20261230073000 +0000" channel="zeemarathi">
     <title lang="en">Sanai Chaughade</title>
-    <desc lang="en">S1 , E202 : Weighed down by his past, Jay rejects the idea of love. But Sharvari comes into his life and destiny ignites a conflict of beliefs, compelling them to explore if they can mend past scars with love.</desc>
+    <desc lang="en">S1 , E12 : Jayraj locks his heart away to escape a painful past. But everything changes when he meets Sharvari. Can these two opposites overcome family drama and fear to find healing?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32659244_b_h10_ad.jpg"/>
   </programme>
   <programme start="20261230073000 +0000" stop="20261230080000 +0000" channel="zeemarathi">
     <title lang="en">Savlayachi Janu Savali</title>
-    <desc lang="en">S1 , E780 : A woman with a dusky complexion and a melodious voice faces various obstacles. Her life gets entangled with a man whose mother wants a beautiful bride for him.</desc>
+    <desc lang="en">S1 , E22 : The Mehendales reach the beauty pageant venue and Asmi frets over Sarang's neglect. Later, Jagannath plans to expose Tara, while Bhairavi anxiously seeks Savali.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29097156_b_h10_ae.jpg"/>
   </programme>
   <programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="zeemarathi">
     <title lang="en">Kamali</title>
-    <desc lang="en">S1 , E522 : Anika humiliates Kamli and bluntly turns down her offer of help. Later, Kamli is moved to tears when she discovers Hrishi's heartfelt surprise.</desc>
+    <desc lang="en">S1 , E10 : Aaba's promise guides Saru towards a firm resolve. Annapoorna takes Ragini to task over Anika's anger, as Kamali finds strength before Shivaji Maharaj's statue.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30594191_b_h8_ad.jpg"/>
   </programme>
-  <programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="zeemarathi">
+  <programme start="20261230083000 +0000" stop="20261230090100 +0000" channel="zeemarathi">
     <title lang="en">Lakshmi Nivas</title>
-    <desc lang="en">S1 , E684 : Vishwa launches an attack and physically assaults Jayant while Ishita blackmails him. On the other hand, everybody makes preparations to welcome Lakshmi home.</desc>
+    <desc lang="en">S1 , E14 : Lakshmi is married to Shriniwas Dalvi, who belongs to a traditional joint family. While she strives to navigate challenges, she supports her husband's dreams.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29094815_b_h10_ab.jpg"/>
   </programme>
-  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="zeemarathi">
+  <programme start="20261230090100 +0000" stop="20261230093000 +0000" channel="zeemarathi">
     <title lang="en">Yetech Ata Mi Nandayala</title>
-    <desc lang="en">S1 , E22 : Unexpected circumstances unite Pooja and Abhijeet in a sudden bond. However, Thakubai swears to hold ultimate authority over their future.</desc>
+    <desc lang="en">S1 , E1 : The villagers celebrate the passing of Thakubai, an arrogant landlord. However, her funeral proceedings take an unexpected and shocking turn.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34752296_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="zeemarathi">
     <title lang="en">Dhaktya Sunbai</title>
-    <desc lang="en">S1 , E28 : An orphan girl's beliefs make her fall in love, feel belonged and eventually become a daughter-in-law.</desc>
+    <desc lang="en">S1 , E6 : During the sacred Janmashtami puja at the temple, Radhika plunges into a deep well, sending Vedant racing to the scene just in time.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
   <programme start="20261230100000 +0000" stop="20261230103000 +0000" channel="zeemarathi">
     <title lang="en">Ichhadhari Naagin</title>
-    <desc lang="en">S1 , E15 : Caught between duty and desire, a shape-shifting serpent struggles to decide her path. She must ultimately choose between seeking revenge and pursuing a forbidden love.</desc>
+    <desc lang="en">S1 , E1 : Nagraj and his daughter, Amruta, journey into the mortal realm carrying the Nagmani to observe a sacred festival.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
   <programme start="20261230103000 +0000" stop="20261230110000 +0000" channel="zeemarathi">
     <title lang="en">Krushnaichya Leki</title>
-    <desc lang="en">S1 , E184 : Facing abandonment and pain, a resilient single mother and her three daughters stand united and strong, weathering life's various challenges with perseverance and grace.</desc>
+    <desc lang="en">S1 , E13 : Matoshree attempts to strike Rupali as a punishment for meeting with Shekhar. However, Gauri steps in to protect her, triggering a major confrontation.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33371774_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230110000 +0000" stop="20261230113000 +0000" channel="zeemarathi">
     <title lang="en">Taarini</title>
-    <desc lang="en">S1 , E478 : Taarini leads a dual life to avenge her mum whilst grappling with harsh truths that test her resolve as both dutiful daughter and daring undercover cop.</desc>
+    <desc lang="en">S1 , E10 : The Belsare and Khandekar families meet to finalise Nishita and Yuvraj's wedding. As Taarini comforts a hurt Sumi, Yuvraj receives a threatening phone call.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905426_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
-    <desc lang="en">S1 , E167 : Swanandi and Samar marry for convenience. Over time, their bond deepens with trust, love and understanding, proving that love can grow unexpectedly.</desc>
+    <desc lang="en">S1 , E9 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="zeemarathi">
     <title lang="en">Yetech Ata Mi Nandayala</title>
-    <desc lang="en">S1 , E22 : Unexpected circumstances unite Pooja and Abhijeet in a sudden bond. However, Thakubai swears to hold ultimate authority over their future.</desc>
+    <desc lang="en">S1 , E1 : The villagers celebrate the passing of Thakubai, an arrogant landlord. However, her funeral proceedings take an unexpected and shocking turn.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34752296_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="zeemarathi">
     <title lang="en">Home Minister</title>
-    <desc lang="en">S1 , E107 : The host visits homemakers from across Maharashtra and challenges them to a series of fun games and gives them a chance to complete all the tasks and win the grand prize.</desc>
+    <desc lang="en">S1 , E4 : The host visits homemakers from across Maharashtra and challenges them to a series of fun games and gives them a chance to complete all the tasks and win the grand prize.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32089469_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="zeemarathi">
     <title lang="en">Dhaktya Sunbai</title>
-    <desc lang="en">S1 , E91 : An orphan girl's beliefs make her fall in love, feel belonged and eventually become a daughter-in-law.</desc>
+    <desc lang="en">S1 , E6 : During the sacred Janmashtami puja at the temple, Radhika plunges into a deep well, sending Vedant racing to the scene just in time.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
   <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="zeemarathi">
     <title lang="en">Krushnaichya Leki</title>
-    <desc lang="en">S1 , E185 : Facing abandonment and pain, a resilient single mother and her three daughters stand united and strong, weathering life's various challenges with perseverance and grace.</desc>
+    <desc lang="en">S1 , E14 : Shankar makes a continuous effort to gain Gauri's romantic affection. Later, he is completely shocked to find out that Matoshree has already selected Jigisha to be his wife.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33371774_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
-    <desc lang="en">S1 , E497 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
+    <desc lang="en">S1 , E10 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230143000 +0000" stop="20261230150000 +0000" channel="zeemarathi">
     <title lang="en">Deep Jyoti</title>
-    <desc lang="en">S1 , E182 : The lives of three sisters take a dramatic turn when they marry into a prestigious, wealthy family. Jyoti must navigate family tensions to solve the mystery of her brother's death.</desc>
+    <desc lang="en">S1 , E9 : Overwhelmed by guilt from the accident, Swaraj attempts to kill himself, prompting Deep to assume responsibility for it. Later, Purushottam takes Deep to the police, and Abhijeet's news crushes Jyoti.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32865339_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="zeemarathi">
@@ -4368,22 +4368,22 @@
   </programme>
   <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="zeemarathi">
     <title lang="en">Taarini</title>
-    <desc lang="en">S1 , E479 : Taarini leads a dual life to avenge her mum whilst grappling with harsh truths that test her resolve as both dutiful daughter and daring undercover cop.</desc>
+    <desc lang="en">S1 , E413 : Taarini leads a dual life to avenge her mum whilst grappling with harsh truths that test her resolve as both dutiful daughter and daring undercover cop.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905426_b_h10_ac.jpg"/>
   </programme>
-  <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="zeemarathi">
+  <programme start="20261230163000 +0000" stop="20261230170100 +0000" channel="zeemarathi">
     <title lang="en">Yetech Ata Mi Nandayala</title>
-    <desc lang="en">S1 , E23 : Unexpected circumstances unite Pooja and Abhijeet in a sudden bond. However, Thakubai swears to hold ultimate authority over their future.</desc>
+    <desc lang="en">S1 , E2 : Unexpected circumstances unite Pooja and Abhijeet in a sudden bond. However, Thakubai swears to hold ultimate authority over their future.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34752296_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="zeemarathi">
+  <programme start="20261230170100 +0000" stop="20261230173000 +0000" channel="zeemarathi">
     <title lang="en">Devmanus Madhla Adhyay</title>
-    <desc lang="en">S1 , E514 : The notorious serial killer, Dr Ajitkumar Dev, relocates to Varanasi where he assumes the identity of Gopal, a tailor who disappeared years ago, and continues his reign of terror.</desc>
+    <desc lang="en">S1 , E12 : Ganga enters the shop as Ajit Kumar conceals money, whilst Appa rejects Phula's suggestion of a union between Gopal and Lali.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30349871_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="zeemarathi">
     <title lang="en">Dhaktya Sunbai</title>
-    <desc lang="en">S1 , E91 : An orphan girl's beliefs make her fall in love, feel belonged and eventually become a daughter-in-law.</desc>
+    <desc lang="en">S1 , E7 : Vedant dramatically saves Radhika's life, while Damayanti entrusts Appa with the sacred gold crown reserved for the Krishna puja.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
   <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="zeemarathi">
@@ -4398,7 +4398,7 @@
   </programme>
   <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
-    <desc lang="en">S1 , E497 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
+    <desc lang="en">S1 , E10 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="zeemarathi">
@@ -4413,42 +4413,42 @@
   </programme>
   <programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
-    <desc lang="en">S1 , E497 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
+    <desc lang="en">S1 , E10 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="zeemarathi">
     <title lang="en">Lakshmi Nivas</title>
-    <desc lang="en">S1 , E684 : Vishwa launches an attack and physically assaults Jayant while Ishita blackmails him. On the other hand, everybody makes preparations to welcome Lakshmi home.</desc>
+    <desc lang="en">S1 , E14 : Lakshmi is married to Shriniwas Dalvi, who belongs to a traditional joint family. While she strives to navigate challenges, she supports her husband's dreams.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29094815_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="zeemarathi">
     <title lang="en">Dhaktya Sunbai</title>
-    <desc lang="en">S1 , E91 : An orphan girl's beliefs make her fall in love, feel belonged and eventually become a daughter-in-law.</desc>
+    <desc lang="en">S1 , E7 : Vedant dramatically saves Radhika's life, while Damayanti entrusts Appa with the sacred gold crown reserved for the Krishna puja.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
   <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="zeemarathi">
     <title lang="en">Devmanus Madhla Adhyay</title>
-    <desc lang="en">S1 , E514 : The notorious serial killer, Dr Ajitkumar Dev, relocates to Varanasi where he assumes the identity of Gopal, a tailor who disappeared years ago, and continues his reign of terror.</desc>
+    <desc lang="en">S1 , E12 : Ganga enters the shop as Ajit Kumar conceals money, whilst Appa rejects Phula's suggestion of a union between Gopal and Lali.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30349871_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
-    <desc lang="en">S1 , E497 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
+    <desc lang="en">S1 , E10 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230230000 +0000" stop="20261230233000 +0000" channel="zeemarathi">
     <title lang="en">Lakshmi Nivas</title>
-    <desc lang="en">S1 , E684 : Vishwa launches an attack and physically assaults Jayant while Ishita blackmails him. On the other hand, everybody makes preparations to welcome Lakshmi home.</desc>
+    <desc lang="en">S1 , E14 : Lakshmi is married to Shriniwas Dalvi, who belongs to a traditional joint family. While she strives to navigate challenges, she supports her husband's dreams.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29094815_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="zeemarathi">
     <title lang="en">Dhaktya Sunbai</title>
-    <desc lang="en">S1 , E91 : An orphan girl's beliefs make her fall in love, feel belonged and eventually become a daughter-in-law.</desc>
+    <desc lang="en">S1 , E7 : Vedant dramatically saves Radhika's life, while Damayanti entrusts Appa with the sacred gold crown reserved for the Krishna puja.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/UuTeziyy.jpg"/>
   </programme>
   <programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="zeemarathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
-    <desc lang="en">S1 , E497 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
+    <desc lang="en">S1 , E10 : Samar, a wealthy tycoon, and Swanandi, a young middle-class professional, enter a marriage of convenience. However, their contractual nuptials gradually evolve into a profound connection.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230000000 +0000" stop="20261230000000 +0000" channel="m80moasa">
@@ -4903,7 +4903,7 @@
   </programme>
   <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="starjalsha">
     <title lang="en">Ashirbad</title>
-    <desc lang="en">S1 , E94 : After falling in love with Mallar, the youngest son in an affection-starved, all-male family, Meghla sets out to turn their disorganised residence into a warm, loving home.</desc>
+    <desc lang="en">S1 , E94 : Meghla stands up to her family and uses video evidence to have Arpan arrested. Later, she and Mallar celebrate Christmas Eve with the family.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34213891_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="starjalsha">
@@ -4913,7 +4913,7 @@
   </programme>
   <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="starjalsha">
     <title lang="en">Kumkum</title>
-    <desc lang="en">S1 , E197 : Defying her 'ill-fated' reputation, the resilient widow Kumkum marries Ishan and revitalises their declining leather enterprise. Furthermore, her visionary designs subsequently catalyse this global triumph.</desc>
+    <desc lang="en">S1 , E197 : Sharu and Nandini realise they once stood on opposing sides in court, leading to a tense exchange. Meanwhile, Kumkum suspects unwelcome intruders may have slipped inside the home.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33394825_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="starjalsha">
@@ -4928,12 +4928,12 @@
   </programme>
   <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="starjalsha">
     <title lang="en">Adorer Nouko</title>
-    <desc lang="en">S1 , E37 : Two close friends, Raji and Sourjo, are confident that their bond will firmly remain platonic. However, will evolving feelings shape their future and change their relationship?</desc>
+    <desc lang="en">S1 , E37 : Sourjo secures a job offer from an American company. Meanwhile, Pratima is overjoyed, as this means Sourjo will stay away from Raji forever.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34689756_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="starjalsha">
     <title lang="en">Gangaa</title>
-    <desc lang="en">S1 , E294 : Growing up as an orphan, Gangaa moves through life fighting societal injustice. Later, she crosses paths with Arjun, a righteous cop, which changes the course of her life.</desc>
+    <desc lang="en">S1 , E294 : Gangaa quietly erases Ahana's non-vegetarian breakfast misstep, easing the guarded resolve in Arjun's heart. Meanwhile, he closes ranks with Promit to clear the shadow over his name.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33318319_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="starjalsha">
@@ -4948,7 +4948,7 @@
   </programme>
   <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="starjalsha">
     <title lang="en">Sangsarer Sangkirtan</title>
-    <desc lang="en">S1 , E227 : Shanti ignites a rivalry with her father-in-law after she marries Jayanta. Later, they both team up to save their heritage.</desc>
+    <desc lang="en">S1 , E227 : Shanti decides to celebrate the New Year without the permission of Bongshi. Consequently, an envious Labonyo plans to complain to Bongshi that Shanti is baking a cake for the party.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32867645_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="starjalsha">
@@ -4958,7 +4958,7 @@
   </programme>
   <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="starjalsha">
     <title lang="en">Adorer Nouko</title>
-    <desc lang="en">S1 , E37 : Two close friends, Raji and Sourjo, are confident that their bond will firmly remain platonic. However, will evolving feelings shape their future and change their relationship?</desc>
+    <desc lang="en">S1 , E37 : Sourjo secures a job offer from an American company. Meanwhile, Pratima is overjoyed, as this means Sourjo will stay away from Raji forever.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34689756_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="starjalsha">
@@ -4968,7 +4968,7 @@
   </programme>
   <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="starjalsha">
     <title lang="en">Ashirbad</title>
-    <desc lang="en">S1 , E94 : After falling in love with Mallar, the youngest son in an affection-starved, all-male family, Meghla sets out to turn their disorganised residence into a warm, loving home.</desc>
+    <desc lang="en">S1 , E94 : Meghla stands up to her family and uses video evidence to have Arpan arrested. Later, she and Mallar celebrate Christmas Eve with the family.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34213891_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="starjalsha">
@@ -4978,7 +4978,7 @@
   </programme>
   <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="starjalsha">
     <title lang="en">Kumkum</title>
-    <desc lang="en">S1 , E197 : Defying her 'ill-fated' reputation, the resilient widow Kumkum marries Ishan and revitalises their declining leather enterprise. Furthermore, her visionary designs subsequently catalyse this global triumph.</desc>
+    <desc lang="en">S1 , E197 : Sharu and Nandini realise they once stood on opposing sides in court, leading to a tense exchange. Meanwhile, Kumkum suspects unwelcome intruders may have slipped inside the home.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33394825_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="starjalsha">
