@@ -1276,15 +1276,15 @@
     <desc lang="en">After facing several differences and family opposition, Rocky and Rani decide to live with each other's families for three months before getting married.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p25177471_v_h10_ae.jpg"/>
   </programme>
-  <programme start="20261231195500 +0000" stop="20261231230000 +0000" channel="embollywoodunlimited">
+  <programme start="20261231195500 +0000" stop="20261231222600 +0000" channel="embollywoodunlimited">
     <title lang="en">Golmaal Again</title>
     <desc lang="en">Five orphan men return to the orphanage they grew up in to attend their mentor's funeral. However, they encounter the ghost of their childhood friend, Khushi, and help her attain salvation.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p14610461_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20261231230000 +0000" stop="20270101020000 +0000" channel="embollywoodunlimited">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/2KIOKvF9.jpg"/>
+  <programme start="20261231222600 +0000" stop="20270101004400 +0000" channel="embollywoodunlimited">
+    <title lang="en">Main Tera Hero</title>
+    <desc lang="en">Seenu and Sunaina fall in love after he saves her from a violent policeman. However, their love story takes a turn when a gangster's daughter wants to marry Seenu.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p10678280_v_h8_ac.jpg"/>
   </programme>
   <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="sonytv">
     <title lang="en">The Kapil Sharma Show</title>
@@ -1653,7 +1653,7 @@
   </programme>
   <programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="starplushd">
     <title lang="en">Anupamaa</title>
-    <desc lang="en">S1 , E2249 : Anupamaa sacrifices her ambitions for family, feeling uncredited. She finds empowerment by living on her terms after trials, showcasing a dramatic journey of resilience and independence.</desc>
+    <desc lang="en">S1 , E2249 : Anupamaa sacrifices her personal ambitions to dedicate her life to her family. However, she eventually decides to live on her own terms after failing to receive credit for her many trials.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18094069_b_h8_ae.jpg"/>
   </programme>
   <programme start="20261231230000 +0000" stop="20261231233000 +0000" channel="starplushd">
@@ -3331,10 +3331,10 @@
     <desc lang="en">S1 , E40 : </desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34685806_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="geotv">
-    <title lang="en">Mann Marzi</title>
-    <desc lang="en">Admired for her beauty, Mansha's desires set off a chain of events that entwine with pragmatic Zara and reshape the lives of Haider's daughters.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29152131_b_h10_ab.jpg"/>
+  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="geotv">
+    <title lang="en">Mohabbat</title>
+    <desc lang="en">S1 , E27 : </desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34214396_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261231000000 +0000" stop="20261231013000 +0000" channel="asianetmovieshd">
     <title lang="en">Romeo</title>
@@ -3366,22 +3366,22 @@
     <desc lang="en">A young man eagerly awaits his wedding, but fate twists cruelly, forcing him into a lifelong bond with a woman who harbours nothing but resentment for him.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29721126_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20261231163000 +0000" stop="20261231193000 +0000" channel="asianetmovieshd">
-    <title lang="en">Oru Indian Pranayakadha</title>
-    <desc lang="en">Aymanam Sidharthan, a leader of the youth wing of a local political party, hopes to succeed in politics. Irene, an Indo-Canadian woman making a documentary on Indian politics, is smitten with him.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p11050559_b_h10_aa.jpg"/>
+  <programme start="20261231163000 +0000" stop="20261231191500 +0000" channel="asianetmovieshd">
+    <title lang="en">No program available</title>
+    <desc lang="en">No program available</desc>
+    <icon src="http://mena-img-cdn-lb.aws.playco.com/livechannels/ASIANETMOVIESHDY2012MML/ASIANETMOVIESHDY2012MML-landscape-poster-v1.jpg"/>
   </programme>
-  <programme start="20261231193000 +0000" stop="20261231213000 +0000" channel="asianetmovieshd">
+  <programme start="20261231191500 +0000" stop="20261231214000 +0000" channel="asianetmovieshd">
     <title lang="en">Neelakasham Pachakadal Chuvanna Bhoomi</title>
     <desc lang="en">Kasi and Suni decide to go on a road trip from Kerala to Nagaland in search of Kasi's girlfriend. On their way, they experience several life-defining moments.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p10180854_b_h10_ab.jpg"/>
   </programme>
-  <programme start="20261231213000 +0000" stop="20261231233000 +0000" channel="asianetmovieshd">
+  <programme start="20261231214000 +0000" stop="20261231232000 +0000" channel="asianetmovieshd">
     <title lang="en">Aayudham</title>
     <desc lang="en">When a powerful explosion occurs at the Vilayam beach seconds after Chief Minister Madhavan leaves the venue, Police Officer Rishikesh is tasked with the investigation to find the truth behind the blast.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p10953533_b_h10_ag.jpg"/>
   </programme>
-  <programme start="20261231233000 +0000" stop="20270101013000 +0000" channel="asianetmovieshd">
+  <programme start="20261231232000 +0000" stop="20270101013000 +0000" channel="asianetmovieshd">
     <title lang="en">Sagar Alias Jacky: Reloaded</title>
     <desc lang="en">When her spouse, Manu, gets kidnapped, Indu approaches her confidante Sagar for succour. Soon, Sagar goes to Goa to save Manu and gets entangled in a lethal game.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p11950327_b_h10_aa.jpg"/>
