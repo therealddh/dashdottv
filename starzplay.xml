@@ -224,7 +224,7 @@
   </programme>
   <programme start="20270101223000 +0000" stop="20270101233000 +0000" channel="arydigital">
     <title lang="en">Lagan Lagi</title>
-    <desc lang="en">Lagan Lagi</desc>
+    <desc lang="en">Was it just a dream, or a warning of what is to come? When fear feels real and the lines between dreams and reality begin to blur, what awaits on the other side?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34382448_b_h10_ab.jpg"/>
   </programme>
   <programme start="20270101233000 +0000" stop="20270102010000 +0000" channel="arydigital">
@@ -602,7 +602,7 @@
     <desc lang="en">S1 , E247 : Naren grows deeply alarmed upon hearing disturbing accounts from the retreat, worrying about Kaveri's well-being. Meanwhile, Kailas and Ragini reach the getaway destination.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32308078_b_h10_ab.jpg"/>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270102003000 +0000" channel="asianethd">
+  <programme start="20270101233000 +0000" stop="20270102020000 +0000" channel="asianethd">
     <title lang="en">Arabikkatha</title>
     <desc lang="en">Mukundan, a staunch communist, exposes politician Karunan's atrocities. However, society rejects him for his outdated views.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p10772227_v_h10_aa.jpg"/>
@@ -767,64 +767,69 @@
     <desc lang="en">S8 , E31 : Shivanya and her cousin Shesha are Ichchadhari Naga Kannikkes. Shivanya's parents are killed by the Raheja family, so Shivanya and Shesha decide to avenge their death. Shivanya marries Riti.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p14286344_b_h10_ad.jpg"/>
   </programme>
-  <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="colorskannada">
-    <title lang="en">Gowri Kalyana</title>
-    <desc lang="en">S1 , E328 : Gowri and her sisters experience a life-altering shift upon encountering the Deenabandhu brothers, as fate draws the two families together into an uncertain future.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32235063_b_h8_ab.jpg"/>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="colorskannada">
+    <title lang="en">No program available</title>
+    <desc lang="en">No program available</desc>
+    <icon src="http://mena-img-cdn-lb.aws.playco.com/livechannels/COLORSKANNADAY2015MKN/COLORSKANNADAY2015MKN-landscape-poster-v1.jpg"/>
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="colorskannada">
+    <title lang="en">Pavithra Bandhana</title>
+    <desc lang="en">S1 , E271 : Fate leads Pavithra to an unexpected encounter at Amma's Coffee shop, oblivious to the peril around her. Her life takes a dramatic turn when an unforeseen marriage to Dev abruptly alters her destiny.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32260804_b_h8_ac.jpg"/>
   </programme>
   <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="colorskannada">
     <title lang="en">Sri Gandhada Gudi</title>
-    <desc lang="en">S1 , E430 : Mahima is left heartbroken after a painful confrontation with her parents at Mutthu's house. Soon after, Chandana and her family offer her warmth, while Bharathi leaves visibly dejected.</desc>
+    <desc lang="en">S1 , E436 : Chandana marries into a family with a troubled past in order to escape her fate. However, can she restore the family's hope?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31372046_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="colorskannada">
     <title lang="en">Muddu Sose</title>
-    <desc lang="en">S1 , E600 : The family is in for a surprise when Vidya bestows the name Meenakshi on the baby during the ceremony. Afterwards, Shivaramegowda breathes a sigh of relief when the case against him is dismissed.</desc>
+    <desc lang="en">S1 , E606 : Vidya's dream of becoming a doctor is threatened when her father decides to get her married. Unfortunately, her father-in-law also believes that women should not pursue education.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29992770_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="colorskannada">
     <title lang="en">Agnisakshi</title>
-    <desc lang="en">S1 , E196 : Manjari dodges Sakshi's questions about her link with Raju. Elsewhere, Mallika vows to stop Sakshi from exposing Raju's true nature.</desc>
+    <desc lang="en">S1 , E202 : Jeevika meets Satvik and marries him with hopes for a bright future together. Her dreams crumble when Satvik demands a divorce on their wedding night.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33388729_b_h8_ac.jpg"/>
   </programme>
   <programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="colorskannada">
     <title lang="en">Gowri Kalyana</title>
-    <desc lang="en">S1 , E108 : A devoted couple face family drama, where a gentle bride, caring husband and manipulative elder test love, trust and tradition.</desc>
+    <desc lang="en">S1 , E329 : Gowri and her sisters experience a life-altering shift upon encountering the Deenabandhu brothers, as fate draws the two families together into an uncertain future.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32235063_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="colorskannada">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/XxiawTGk.jpg"/>
+    <title lang="en">Nandagokula</title>
+    <desc lang="en">S1 , E416 : Nandakumar shares a close relationship with his family. However, when enemies threaten his loved ones, can he stop his family from breaking apart?</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p30380510_b_h10_ab.jpg"/>
   </programme>
   <programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="colorskannada">
     <title lang="en">Pavithra Bandhana</title>
-    <desc lang="en">S1 , E265 : Pavithra manages to get into Rajath's phone in search of his hidden truths. Later, Rajath shares his scheme to divert her attention away from looking into Tilak's accident.</desc>
+    <desc lang="en">S1 , E271 : Fate leads Pavithra to an unexpected encounter at Amma's Coffee shop, oblivious to the peril around her. Her life takes a dramatic turn when an unforeseen marriage to Dev abruptly alters her destiny.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32260804_b_h8_ac.jpg"/>
   </programme>
   <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="colorskannada">
     <title lang="en">Sri Gandhada Gudi</title>
-    <desc lang="en">S1 , E430 : Mahima is left heartbroken after a painful confrontation with her parents at Mutthu's house. Soon after, Chandana and her family offer her warmth, while Bharathi leaves visibly dejected.</desc>
+    <desc lang="en">S1 , E436 : Chandana marries into a family with a troubled past in order to escape her fate. However, can she restore the family's hope?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31372046_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="colorskannada">
     <title lang="en">Agnisakshi</title>
-    <desc lang="en">S1 , E196 : Manjari dodges Sakshi's questions about her link with Raju. Elsewhere, Mallika vows to stop Sakshi from exposing Raju's true nature.</desc>
+    <desc lang="en">S1 , E202 : Jeevika meets Satvik and marries him with hopes for a bright future together. Her dreams crumble when Satvik demands a divorce on their wedding night.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p33388729_b_h8_ac.jpg"/>
   </programme>
   <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="colorskannada">
     <title lang="en">Muddu Sose</title>
-    <desc lang="en">S1 , E600 : The family is in for a surprise when Vidya bestows the name Meenakshi on the baby during the ceremony. Afterwards, Shivaramegowda breathes a sigh of relief when the case against him is dismissed.</desc>
+    <desc lang="en">S1 , E606 : Vidya's dream of becoming a doctor is threatened when her father decides to get her married. Unfortunately, her father-in-law also believes that women should not pursue education.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29992770_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="colorskannada">
     <title lang="en">Sri Gandhada Gudi</title>
-    <desc lang="en">S1 , E430 : Mahima is left heartbroken after a painful confrontation with her parents at Mutthu's house. Soon after, Chandana and her family offer her warmth, while Bharathi leaves visibly dejected.</desc>
+    <desc lang="en">S1 , E436 : Chandana marries into a family with a troubled past in order to escape her fate. However, can she restore the family's hope?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31372046_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="colorskannada">
     <title lang="en">Gowri Kalyana</title>
-    <desc lang="en">S1 , E108 : A devoted couple face family drama, where a gentle bride, caring husband and manipulative elder test love, trust and tradition.</desc>
+    <desc lang="en">S1 , E329 : Gowri and her sisters experience a life-altering shift upon encountering the Deenabandhu brothers, as fate draws the two families together into an uncertain future.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p32235063_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270101000000 +0000" stop="20270101002500 +0000" channel="zeebangla">
@@ -887,9 +892,9 @@
     <desc lang="en">After his elder brother's death, Nripen and his wife trouble his daughter, Gita. Things take a turn when Gita flees to Calcutta and falls in love with a taxi driver.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/f3kpHdtF.jpg"/>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270102003000 +0000" channel="zeebangla">
+  <programme start="20270101233000 +0000" stop="20270102002700 +0000" channel="zeebangla">
     <title lang="en">Patanjali Yog - By Yogrishi Swami Ramdev</title>
-    <desc lang="en">S1 , E500 : Baba Ramdev emphasises the importance of yoga and demonstrates various asanas and breathing exercises that enable one to lead a healthy and stress-free life.</desc>
+    <desc lang="en">S1 , E1533 : Baba Ramdev emphasises the importance of yoga and demonstrates various asanas and breathing exercises that enable one to lead a healthy and stress-free life.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p28747290_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="indiatoday">
@@ -1207,10 +1212,15 @@
     <desc lang="en">Sameer struggles with anger issues that complicate his personal life and relationships. His world takes an unexpected turn when he meets Rani.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p89329_v_h10_ad.jpg"/>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270102034900 +0000" channel="embollywoodunlimited">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/2KIOKvF9.jpg"/>
+  <programme start="20270101220000 +0000" stop="20270101234900 +0000" channel="embollywoodunlimited">
+    <title lang="en">Mumbai Matinee</title>
+    <desc lang="en">Debu Chatterjee is in his 30s and is chided by everyone he knows as a virgin. Tired of being stereotyped in this manner, he confides in Baba Hindustani and Pyarelal about his predicament, and they offer to help.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p82492_v_h10_ab.jpg"/>
+  </programme>
+  <programme start="20270101234900 +0000" stop="20270102013100 +0000" channel="embollywoodunlimited">
+    <title lang="en">Bollywood Calling</title>
+    <desc lang="en">Patrick Stormaire, an ill, alcoholic American film director sets out to make a Bollywood movie. However, when he arrives in India, he learns that the script is yet to be written.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p74984_v_h8_ab.jpg"/>
   </programme>
   <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="sonytv">
     <title lang="en">The Kapil Sharma Show</title>
