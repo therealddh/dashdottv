@@ -329,7 +329,7 @@
   </programme>
   <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="colorshd">
     <title lang="en">Tuu Juliet Jatt Di</title>
-    <desc lang="en">S1 , E412 : Focused Heer encounters privileged Nawab, sparking an unexpected romance. Their journey unfolds amidst challenges, revealing a tale of love intertwined with deception and emotional turmoil.</desc>
+    <desc lang="en">S1 , E412 : Fateh assaults Arjun and holds Nawab at gunpoint before Nawab retaliates. Later, Kanika exposes Fateh for arrest while Heer and Nawab mend their bond.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31644915_b_h10_ad.jpg"/>
   </programme>
   <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="colorshd">
@@ -604,7 +604,7 @@
   </programme>
   <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="colorskannada">
     <title lang="en">Sri Gandhada Gudi</title>
-    <desc lang="en">S1 , E437 : Chandana marries into a family with a troubled past in order to escape her fate. However, can she restore the family's hope?</desc>
+    <desc lang="en">S1 , E437 : Chandana steps in to free Mahima after Bablu corners her. Elsewhere, Hari coaches Mutthu on how to confess his feelings to Mahima.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31372046_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270102153000 +0000" stop="20270102170000 +0000" channel="colorskannada">
@@ -624,7 +624,7 @@
   </programme>
   <programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="colorskannada">
     <title lang="en">Sri Gandhada Gudi</title>
-    <desc lang="en">S1 , E437 : Chandana marries into a family with a troubled past in order to escape her fate. However, can she restore the family's hope?</desc>
+    <desc lang="en">S1 , E437 : Chandana steps in to free Mahima after Bablu corners her. Elsewhere, Hari coaches Mutthu on how to confess his feelings to Mahima.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31372046_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="colorskannada">
@@ -654,7 +654,7 @@
   </programme>
   <programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="colorskannada">
     <title lang="en">Sri Gandhada Gudi</title>
-    <desc lang="en">S1 , E437 : Chandana marries into a family with a troubled past in order to escape her fate. However, can she restore the family's hope?</desc>
+    <desc lang="en">S1 , E437 : Chandana steps in to free Mahima after Bablu corners her. Elsewhere, Hari coaches Mutthu on how to confess his feelings to Mahima.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31372046_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="colorskannada">
@@ -669,7 +669,7 @@
   </programme>
   <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="colorskannada">
     <title lang="en">Sri Gandhada Gudi</title>
-    <desc lang="en">S1 , E437 : Chandana marries into a family with a troubled past in order to escape her fate. However, can she restore the family's hope?</desc>
+    <desc lang="en">S1 , E437 : Chandana steps in to free Mahima after Bablu corners her. Elsewhere, Hari coaches Mutthu on how to confess his feelings to Mahima.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31372046_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="colorskannada">
@@ -682,64 +682,59 @@
     <desc lang="en">S1 , E1533 : Baba Ramdev emphasises the importance of yoga and demonstrates various asanas and breathing exercises that enable one to lead a healthy and stress-free life.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p28747290_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20270102002700 +0000" stop="20270102023000 +0000" channel="zeebangla">
+  <programme start="20270102002700 +0000" stop="20270102022800 +0000" channel="zeebangla">
     <title lang="en">Dabaru</title>
     <desc lang="en">Chess prodigy Surya overcomes adversity on the streets of Kolkata to pursue the Grandmaster title. Later, guided by his family and coach, he strives to realise his dream.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31190576_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="zeebangla">
-    <title lang="en">Sakaler Sure</title>
-    <desc lang="en">S1 , E247 : Bengali artists love devotional and folk songs. These songs inspire singers and audiences alike. They celebrate culture and faith, creating a shared experience.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29905543_b_h10_aa.jpg"/>
+  <programme start="20270102022800 +0000" stop="20270102033000 +0000" channel="zeebangla">
+    <title lang="en">Sokaler Sure</title>
+    <desc lang="en">S1 , E37 : Talented singers and artists present popular Bengali devotional and folk songs, captivating audiences with soulful performances that celebrate traditional music, culture and the beauty of melodies.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29794356_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="zeebangla">
-    <title lang="en">Sakaler Sure</title>
-    <desc lang="en">S1 , E864 : Bengali artists love devotional and folk songs. These songs inspire singers and audiences alike. They celebrate culture and faith, creating a shared experience.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29905543_b_h10_aa.jpg"/>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102060000 +0000" channel="zeebangla">
+  <programme start="20270102033000 +0000" stop="20270102061700 +0000" channel="zeebangla">
     <title lang="en">Hubba</title>
     <desc lang="en">Hubba Shyamal, a notorious gangster from the West Bengal town of Konnagar, delves into a variety of criminal activities and even makes a foray into politics.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p26534749_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20270102060000 +0000" stop="20270102090000 +0000" channel="zeebangla">
+  <programme start="20270102061700 +0000" stop="20270102085000 +0000" channel="zeebangla">
     <title lang="en">Geet Sangeet</title>
     <desc lang="en">Abandoning his affluent background, a man chases his musical dreams. However, he finds himself employed as a driver and becomes smitten with his boss's daughter.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p28891756_b_h8_ac.jpg"/>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270102113000 +0000" channel="zeebangla">
+  <programme start="20270102085000 +0000" stop="20270102113000 +0000" channel="zeebangla">
     <title lang="en">Asha-O-Bhalobasa</title>
     <desc lang="en">Bijoy is jailed after being framed by Bilas Dutta, a famous businessman, and unable to deal with it, his sister commits suicide. When he is released from prison, Bijoy vows to seek revenge.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p19586966_b_h8_ac.jpg"/>
   </programme>
-  <programme start="20270102113000 +0000" stop="20270102143000 +0000" channel="zeebangla">
+  <programme start="20270102113000 +0000" stop="20270102142300 +0000" channel="zeebangla">
     <title lang="en">Ajker Santan</title>
     <desc lang="en">Chandranath, a factory worker, dies trying to fund his daughter Rani's wedding. After his death, his biological children mistreat his family, while his adopted son Aninda shows true loyalty.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p26127095_b_h10_ac.jpg"/>
   </programme>
-  <programme start="20270102143000 +0000" stop="20270102173000 +0000" channel="zeebangla">
+  <programme start="20270102142300 +0000" stop="20270102165800 +0000" channel="zeebangla">
     <title lang="en">Baccha Shoshur</title>
     <desc lang="en">Spandan leads a blissful married life with his wife, Jonaki. However, things take a hilarious turn after their son, Gutlu, is born.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18186630_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="zeebangla">
+  <programme start="20270102165800 +0000" stop="20270102193600 +0000" channel="zeebangla">
     <title lang="en">Rakhal Raja</title>
     <desc lang="en">Princess Radha is captivated by Ajay's music and falls in love with him. However, Ajay's devoted childhood friend, Phul, selflessly decides to sacrifice her own feelings to unite the pair.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31411471_b_h8_aa.jpg"/>
   </programme>
-  <programme start="20270102193000 +0000" stop="20270102213000 +0000" channel="zeebangla">
+  <programme start="20270102193600 +0000" stop="20270102213200 +0000" channel="zeebangla">
     <title lang="en">Trinetra</title>
     <desc lang="en">Tony is a lively young man who grew up under the careful care of Maria and Patrick, but later comes to know that he was adopted when he reunites with his birth mother who is in jail for murder.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p136224_v_h10_aa.jpg"/>
   </programme>
-  <programme start="20270102213000 +0000" stop="20270102233000 +0000" channel="zeebangla">
+  <programme start="20270102213200 +0000" stop="20270102233000 +0000" channel="zeebangla">
     <title lang="en">Priyojon</title>
     <desc lang="en">Jamuna's daughter Radha is in love with Amol but no one has a clue about their affair. Jamuna fixes Radha's marriage with another boy and realizes later that she is in love with Amol.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p31415730_b_h10_aa.jpg"/>
   </programme>
-  <programme start="20270102233000 +0000" stop="20270103003000 +0000" channel="zeebangla">
+  <programme start="20270102233000 +0000" stop="20270103002500 +0000" channel="zeebangla">
     <title lang="en">Patanjali Yog - By Yogrishi Swami Ramdev</title>
-    <desc lang="en">S1 , E501 : Baba Ramdev emphasises the importance of yoga and demonstrates various asanas and breathing exercises that enable one to lead a healthy and stress-free life.</desc>
+    <desc lang="en">S1 , E1534 : Baba Ramdev shows how yoga can help you. He explains different yoga poses. These poses can make your life healthier and less stressful. Learn yoga from Baba Ramdev!</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p28747290_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="indiatoday">
@@ -1052,15 +1047,20 @@
     <desc lang="en">Krish and Ananya decide that they will not get married until they can win their parents' approval, but cultural differences between the families pose a problem.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p10631237_v_h10_ab.jpg"/>
   </programme>
-  <programme start="20270102192500 +0000" stop="20270102230000 +0000" channel="embollywoodunlimited">
+  <programme start="20270102192500 +0000" stop="20270102214000 +0000" channel="embollywoodunlimited">
     <title lang="en">Golmaal Returns</title>
     <desc lang="en">Gopal gets stuck in a yacht for a night after he saves an attractive young woman. However, his wife, Ekta, suspects him of having an affair and decides to uncover the truth.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p190560_v_h10_ab.jpg"/>
   </programme>
-  <programme start="20270102230000 +0000" stop="20270103020000 +0000" channel="embollywoodunlimited">
-    <title lang="en">Movie</title>
-    <desc lang="en">Movie</desc>
-    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/2KIOKvF9.jpg"/>
+  <programme start="20270102214000 +0000" stop="20270102234200 +0000" channel="embollywoodunlimited">
+    <title lang="en">Force 2</title>
+    <desc lang="en">ACP Yashwardhan, a dutiful and honest police officer, teams up with RAW agent Kamaljit Kaur to expose an inside informer who leaks sensitive information to a foreign agency targeting the RAW agents.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p13507522_v_h10_ab.jpg"/>
+  </programme>
+  <programme start="20270102234200 +0000" stop="20270103050000 +0000" channel="embollywoodunlimited">
+    <title lang="en">Salaam E Ishq: A Tribute to Love</title>
+    <desc lang="en">According to a famous author, love is not always easy, but it is worth the struggle. Exemplifying this sentiment, six couples burn some bridges and bridge some distances to find their happiness.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p166653_v_h8_ah.jpg"/>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="sonytv">
     <title lang="en">The Kapil Sharma Show</title>
@@ -1309,7 +1309,7 @@
   </programme>
   <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="starplushd">
     <title lang="en">Dil Ki Bewafaiyaan</title>
-    <desc lang="en">S1 , E40 : A middle-aged man yearns for a deeper connection and desperately tries to ignite a passionate spark within his comfortable but mundane marriage.</desc>
+    <desc lang="en">S1 , E40 : Manav tells Suhani to hide her relationship with Akshat from Prisha and move on. Later, he reminds Kamna that Janaki stood by him after Kamna abandoned him.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34616200_b_h10_aa.jpg"/>
   </programme>
   <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="starplushd">
@@ -1329,7 +1329,7 @@
   </programme>
   <programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="starplushd">
     <title lang="en">Apsara</title>
-    <desc lang="en">S1 , E74 : Empowered Sunheri continuously shields her heavenly community against prevailing malevolence. However, her sibling Dhara constantly opposes her.</desc>
+    <desc lang="en">S1 , E74 : Sunheri pushes through her pain to save Shaurya by praying at Ichhashakti temple. Later, Anjali reveals Nirati's truth, and Dhara finally trusts Sunheri.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34356169_b_h10_aa.jpg"/>
   </programme>
   <programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="starplushd">
@@ -3477,25 +3477,25 @@
     <desc lang="en">The host showcases the features of a variety of products manufactured by renowned brands that can be purchased from the comfort of one's home.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/klN7lrpJ.jpg"/>
   </programme>
-  <programme start="20270102013000 +0000" stop="20270102023000 +0000" channel="zeetamil">
+  <programme start="20270102013000 +0000" stop="20270102023200 +0000" channel="zeetamil">
     <title lang="en">Olimayamana Ethirkaalam</title>
     <desc lang="en">S1 , E5992 : Various subject-matter experts provide a comprehensive and detailed insight into future predictions and offer guidance to lead a healthy life.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p11071709_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="zeetamil">
+  <programme start="20270102023200 +0000" stop="20270102030000 +0000" channel="zeetamil">
     <title lang="en">Chennaiyil Thiruvaiyaru</title>
     <desc lang="en">S1 , E6 : An event recreating the atmosphere of Thiruvaiyaru in Chennai. Non-stop music by various artists, including leading musicians Sudha Ragunathan, Nithyashree Mahadevan and Sowmya.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/klN7lrpJ.jpg"/>
   </programme>
   <programme start="20270102030000 +0000" stop="20270102043000 +0000" channel="zeetamil">
     <title lang="en">Sa Re Ga Ma Pa</title>
-    <desc lang="en">S3 , E24 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18296258_b_h8_aj.jpg"/>
+    <desc lang="en">S1 , E24 : Aspiring singers compete against each other and demonstrate their talents before a panel of judges to win the coveted title.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p27270862_b_h10_aa.jpg"/>
   </programme>
   <programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="zeetamil">
     <title lang="en">Sa Re Ga Ma Pa</title>
-    <desc lang="en">S3 , E25 : Aspiring singers showcase their talents and compete against each other in a series of challenges to win the prestigious competition.</desc>
-    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p18296258_b_h8_aj.jpg"/>
+    <desc lang="en">S2021 , E25 : A panel of music maestros aims to discover the country's next singing sensation among a pool of contenders, each of whom brings their own distinct style to the stage.</desc>
+    <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p20659790_b_h10_aa.jpg"/>
   </programme>
   <programme start="20270102050000 +0000" stop="20270102063000 +0000" channel="zeetamil">
     <title lang="en">Mass Pasanga VS Class Ponnunga</title>
@@ -3524,7 +3524,7 @@
   </programme>
   <programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="zeetamil">
     <title lang="en">Idhayam</title>
-    <desc lang="en">S1 , E1196 : A shy woman from a small town falls for a wealthy tycoon but struggles to express her feelings. Subsequently, she tries to overcome her insecurities.</desc>
+    <desc lang="en">S1 , E850 : Bharathi donates his heart to Aadhi. Aadhi seeks out Bharathi to express gratitude. They feel an immediate connection. Could this be the beginning of a meaningful relationship?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29123848_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="zeetamil">
@@ -3604,7 +3604,7 @@
   </programme>
   <programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="zeetamil">
     <title lang="en">Idhayam</title>
-    <desc lang="en">S1 , E1196 : A shy woman from a small town falls for a wealthy tycoon but struggles to express her feelings. Subsequently, she tries to overcome her insecurities.</desc>
+    <desc lang="en">S1 , E850 : Bharathi donates his heart to Aadhi. Aadhi seeks out Bharathi to express gratitude. They feel an immediate connection. Could this be the beginning of a meaningful relationship?</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p29123848_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="zeetamil">
@@ -3729,7 +3729,7 @@
   </programme>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="zeemarathi">
     <title lang="en">Yetech Ata Mi Nandayala</title>
-    <desc lang="en">S1 , E25 : Unexpected circumstances unite Pooja and Abhijeet in a sudden bond. However, Thakubai swears to hold ultimate authority over their future.</desc>
+    <desc lang="en">S1 , E25 : Arriving at the same venue for a job interview, Shivani and Abhijeet cross paths. Soon after, Swati steps in and blames Abhijeet for a theft.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34752296_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="zeemarathi">
@@ -3754,7 +3754,7 @@
   </programme>
   <programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="zeemarathi">
     <title lang="en">Yetech Ata Mi Nandayala</title>
-    <desc lang="en">S1 , E25 : Unexpected circumstances unite Pooja and Abhijeet in a sudden bond. However, Thakubai swears to hold ultimate authority over their future.</desc>
+    <desc lang="en">S1 , E25 : Arriving at the same venue for a job interview, Shivani and Abhijeet cross paths. Soon after, Swati steps in and blames Abhijeet for a theft.</desc>
     <icon src="https://mena-img-epg-cdn-lb.aws.playco.com/assets/p34752296_b_h8_ab.jpg"/>
   </programme>
   <programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="zeemarathi">
